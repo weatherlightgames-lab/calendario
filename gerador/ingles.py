@@ -57,8 +57,23 @@ def pagina(SER, FUT):
     apps = ''.join(f'<li><span>{html.escape(n)}</span><span>{html.escape(NEEDS[g])}</span></li>' for g, n in jogos if g in NEEDS)
     desc = ("Trading card game store in Évora, Portugal. Weekly Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, "
             "Digimon and Gundam tournaments, open to visitors. Schedule, prices and how to join.")
-    ld = {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": "en", "name": "Weatherlight — Game store in Évora, Portugal",
-          "url": url, "about": {"@type": "GameStore", "name": "Weatherlight Games & Collectibles", "url": "https://www.weatherlightgames.pt/"}}
+    faq = [
+        ("Is there a card shop in Évora?",
+         "Yes: Weatherlight Games &amp; Collectibles, a game store in Évora with Pokémon TCG, Magic: The Gathering, One Piece Card Game, Yu-Gi-Oh!, "
+         "Digimon, Gundam Card Game, Riftbound and more, plus anime figures, Gunpla and miniatures."),
+        ("Are your trading cards in English?",
+         "Most of our trading card products are English editions, so they're easy to play with wherever you live. Each product name shows its language (EN)."),
+        ("Can I play in an event while I'm visiting?",
+         "Of course! Pick an event above, create your account in the game's app before you come, and arrive a little early to check in at the counter."),
+        ("Do you speak English?", "We all do, so just ask!"),
+        ("Do you sell single cards?", "Not at the moment: we sell sealed products only, in the shop and online."),
+        ("Where is the shop?", f"At Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal. <a href=\"{MAPS}\">Open it in Google Maps</a>."),
+    ]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "inLanguage": "en", "name": "Weatherlight — Game store in Évora, Portugal", "url": url,
+         "primaryImageOfPage": f"{BASE}/img/fachada.webp",
+         "about": {"@type": "GameStore", "name": "Weatherlight Games & Collectibles", "url": "https://www.weatherlightgames.pt/"}},
+        {"@type": "FAQPage", "url": url, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": __import__("re").sub("<[^>]+>", "", a).replace("&amp;", "&")}} for q, a in faq]}]}
     css = (".evl{list-style:none;margin:0;padding:0}"
            ".evl li{display:grid;grid-template-columns:48px minmax(10rem,13rem) minmax(0,1fr) auto;gap:.15rem 1rem;align-items:center;padding:.55rem 0;border-top:1px dashed var(--line)}"
            ".evl li:first-child{border-top:0;padding-top:0}.evl li span:nth-of-type(1),.evl li span:nth-of-type(3){color:var(--muted)}"
@@ -66,6 +81,11 @@ def pagina(SER, FUT):
            ".evl a,.box a{color:var(--link)}"
            ".apps li{display:grid;grid-template-columns:minmax(9rem,15rem) 1fr;gap:.2rem 1rem}.apps li span:last-child{color:var(--muted)}"
            ".horario li span:last-child{color:var(--muted)}.box p+p{margin-top:.7rem}"
+           ".faixa{position:relative;z-index:0;height:calc(clamp(150px,24vw,320px) + 120px);margin-top:-120px;overflow:hidden;background:#13232a}"
+           ".faixa img{display:block;width:100%;height:100%;object-fit:cover}"
+           "header.cf{position:relative;z-index:2;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent)}"
+           "header.cf::after{display:none}header.cf .wrap{padding-bottom:8.5rem}"
+           ".faq dt{font-weight:500;margin-top:1rem}.faq dt:first-of-type{margin-top:.4rem}.faq dd{margin:.25rem 0 0;color:var(--muted)}"
            "@media (max-width:560px){.evl li{grid-template-columns:48px minmax(0,1fr) auto;align-items:start}.evl img,.evl i{grid-row:1/3}"
            ".evl li span:nth-of-type(1){grid-column:2/-1}.evl li span:nth-of-type(2){grid-column:2}.evl li span:nth-of-type(3){grid-column:3;grid-row:2}.apps li{grid-template-columns:1fr}}")
     head = series.SHELL
@@ -86,19 +106,20 @@ def pagina(SER, FUT):
 <style>{css}</style>
 </head>
 <body>
-<header>
+<header class="cf">
   <div class="wrap">
     <span class="crumbs"><a href="/">Calendário Weatherlight</a> › English</span>
-    <h1>Game store in Évora, Portugal</h1>
+    <h1>Game store in <em>Évora</em>, Portugal</h1>
     <p class="sub">Trading card games, tournaments and collectibles at Weatherlight</p>
-    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
+    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
   </div>
 </header>
+<div class="faixa"><img src="/img/fachada.webp" alt="The front of the Weatherlight Games shop on Rua Frei José Maria Évora, Évora" style="object-position:50% 75%" fetchpriority="high"></div>
 <main>
   <div class="wrap">
     <section class="box"><h2>Welcome aboard</h2>
       <p class="m">Weatherlight Games &amp; Collectibles is a game store in the centre of Évora, open since 2020. We run around 15 events a week for Magic: The Gathering, Pokémon TCG, One Piece Card Game, Yu-Gi-Oh!, Riftbound, Digimon, Gundam and Cyberpunk TCG, from relaxed weekly events to official tournaments.</p>
-      <p class="m">Visiting Évora? You are welcome to join any event, and our whole team speaks English. English cards are allowed in most official tournaments in Portugal, and you can buy boosters, decks, sleeves and other accessories in store.</p></section>
+      <p class="m">Visiting Évora? You are welcome to join any event, and our whole team speaks English. Look for the white building with Pikachu, Luffy and Yugi in the windows! English cards are allowed in most official tournaments in Portugal, and you can buy boosters, decks, sleeves and other accessories in store.</p></section>
     <section class="box"><h2>Weekly events</h2><ul class="evl">{linhas}</ul>
       <p class="m small">Holidays and schedule changes are announced in the <a href="/">weekly calendar</a> (in Portuguese, with dates and times).</p></section>
     {f'<section class="box"><h2>Upcoming special events</h2><ul class="evl">{esp}</ul></section>' if esp else ''}
@@ -106,6 +127,7 @@ def pagina(SER, FUT):
       <p class="m">Most games use an official app for sign-ups, pairings and results, so create your account before you come. On the day, check in at our counter within the time shown in the event details. The entry fee is paid at check-in.</p>
       <ul class="dates apps" style="margin-top:.9rem">{apps}</ul>
       <p class="m small">For Constructed events, bring your own deck. For Sealed, Draft and Prereleases, you get the cards at the event. Questions? Ask us on <a href="{DISCORD}">Discord</a>.</p></section>
+    <section class="box faq"><h2>Frequently asked questions</h2><dl>{''.join(f'<dt>{q}</dt><dd>{a}</dd>' for q, a in faq)}</dl></section>
     <section class="box"><h2>Visit us</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HOURS)}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal · <a href="{MAPS}">Open in Maps</a> · +351 266 735 119 · <a href="https://www.weatherlightgames.pt/">Online store</a> (in Portuguese)</p></section>
   </div>
