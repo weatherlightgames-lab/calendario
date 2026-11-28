@@ -55,9 +55,12 @@ def pagina(SER, FUT):
     for s in SER:
         if s['jogo'] not in [j for j, _ in jogos]: jogos.append((s['jogo'], s['nome_jogo']))
     apps = ''.join(f'<li><span>{html.escape(n)}</span><span>{html.escape(NEEDS[g])}</span></li>' for g, n in jogos if g in NEEDS)
-    desc = ("Trading card game store in Évora, Portugal. Weekly Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, "
+    desc = ("Game store in Évora, Portugal: Pokémon, Magic, One Piece and other trading cards (mostly English editions), anime figures, Gunpla and collectibles. Weekly Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, "
             "Digimon and Gundam tournaments, open to visitors. Schedule, prices and how to join.")
     faq = [
+        ("What can I buy at Weatherlight?",
+         "Booster packs and boxes, decks and collections for the main trading card games, anime figures, Gunpla and other model kits, miniatures, board games, sleeves, binders and other accessories. "
+         f"See the <a href=\"{series.NOVIDADES}/en/\">latest arrivals</a>."),
         ("Is there a card shop in Évora?",
          "Yes: Weatherlight Games &amp; Collectibles, a game store in Évora with Pokémon TCG, Magic: The Gathering, One Piece Card Game, Yu-Gi-Oh!, "
          "Digimon, Gundam Card Game, Riftbound and more, plus anime figures, Gunpla and miniatures."),
@@ -94,7 +97,7 @@ def pagina(SER, FUT):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Game store in Évora, Portugal: Magic, Pokémon & TCG tournaments | Weatherlight</title>
+<title>Game store in Évora, Portugal: trading cards, anime figures & TCG tournaments | Weatherlight</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
@@ -110,7 +113,7 @@ def pagina(SER, FUT):
   <div class="wrap">
     <span class="crumbs"><a href="/">Calendário Weatherlight</a> › English</span>
     <h1>Game store in <em>Évora</em>, Portugal</h1>
-    <p class="sub">Trading card games, tournaments and collectibles at Weatherlight</p>
+    <p class="sub">Trading cards, anime figures, Gunpla and collectibles, plus weekly tournaments, at Weatherlight</p>
     <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
   </div>
 </header>
@@ -118,8 +121,9 @@ def pagina(SER, FUT):
 <main>
   <div class="wrap">
     <section class="box"><h2>Welcome aboard</h2>
-      <p class="m">Weatherlight Games &amp; Collectibles is a game store in the centre of Évora, open since 2020. We run around 15 events a week for Magic: The Gathering, Pokémon TCG, One Piece Card Game, Yu-Gi-Oh!, Riftbound, Digimon, Gundam and Cyberpunk TCG, from relaxed weekly events to official tournaments.</p>
-      <p class="m">Visiting Évora? You are welcome to join any event, and our whole team speaks English. Look for the white building with Pikachu, Luffy and Yugi in the windows! English cards are allowed in most official tournaments in Portugal, and you can buy boosters, decks, sleeves and other accessories in store.</p></section>
+      <p class="m">Weatherlight Games &amp; Collectibles is a game store in the centre of Évora, open since 2020. Come in for trading card games (Pokémon TCG, Magic: The Gathering, One Piece Card Game, Yu-Gi-Oh!, Digimon, Gundam, Riftbound and more, mostly in English), anime figures, Gunpla and other model kits, miniatures, board games, sleeves and accessories. Look for the white building with Pikachu, Luffy and Yugi in the windows!</p>
+      <p class="m">Want to play too? We run around 15 events a week, from relaxed weekly events to official tournaments, and visitors are always welcome. Our whole team speaks English, and English cards are allowed in most official tournaments in Portugal.</p></section>
+    {series.novidades_html(".", "Latest arrivals", 10, "en", True)}
     <section class="box"><h2>Weekly events</h2><ul class="evl">{linhas}</ul>
       <p class="m small">Holidays and schedule changes are announced in the <a href="/">weekly calendar</a> (in Portuguese, with dates and times).</p></section>
     {f'<section class="box"><h2>Upcoming special events</h2><ul class="evl">{esp}</ul></section>' if esp else ''}
