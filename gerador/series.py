@@ -296,17 +296,21 @@ PASTA={"magic":"magic","poke":"pokemon","op":"one-piece","ygo":"yu-gi-oh","rift"
 NOVIDADES = "https://novidades.weatherlightgames.pt"
 
 
-def novidades_html(q, titulo=None, maximo=8):
+def novidades_html(q, titulo=None, maximo=8, lingua="pt", variado=False):
+    """variado=True: mistura as categorias (o mais recente de cada uma primeiro), para a página em inglês."""
     """Caixa com os produtos relacionados que chegaram à loja (lidos do site das novidades no browser).
     q: termos separados por | (ex. "OP18|DP-13"). A caixa fica escondida se não houver produtos."""
     if not q: return ""
     titulo = titulo or "Produtos que chegaram à loja"
     js = ("(async()=>{const s=document.currentScript.previousElementSibling,g=s.querySelector('.nvd-g');"
           "try{const d=await fetch('" + NOVIDADES + "/dados.json').then(r=>r.json());const rx=new RegExp(s.dataset.q,'i');"
-          "const l=d.filter(p=>rx.test(p.nome)).slice(0," + str(maximo) + ");if(!l.length)return;"
+          "let l=d.filter(p=>rx.test(p.nome)&&p.tipo!=='Bilhetes');"
+          + ("const gr={};l.forEach(p=>(gr[p.tipo||'']=gr[p.tipo||'']||[]).push(p));const ks=Object.keys(gr),v=[];"
+             "for(let i=0;v.length<" + str(maximo) + "&&ks.some(k=>gr[k][i]);i++)ks.forEach(k=>{if(gr[k][i]&&v.length<" + str(maximo) + ")v.push(gr[k][i])});l=v;" if variado else "") +
+          "l=l.slice(0," + str(maximo) + ");if(!l.length)return;"
           "const e=t=>String(t??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]));"
           "const sq=u=>u.replace(/\\/media\\/images\\/(thumb\\/|square\\/)?/,'/media/images/square/');"
-          "const pr=v=>v==null?'':Number(v).toFixed(2).replace('.',',')+' €';"
+          + ("const pr=v=>v==null?'':'€'+Number(v).toFixed(2);" if lingua == "en" else "const pr=v=>v==null?'':Number(v).toFixed(2).replace('.',',')+' €';") +
           "const ut=u=>u+(u.includes('?')?'&':'?')+'utm_source=eventos&utm_medium=site&utm_campaign=novidades';"
           "g.innerHTML=l.map(p=>{const im=(p.imagens&&p.imagens[0])||p.imagem;return '<a class=\"nvd-c\" href=\"'+e(ut(p.url))+'\" target=\"_blank\" rel=\"noopener\">'"
           "+(im?'<span class=\"nvd-i\"><img src=\"'+e(sq(im))+'\" alt=\"\" loading=\"lazy\"></span>':'')+'<strong>'+e(p.nome)+'</strong><span class=\"price\">'+pr(p.preco)+'</span></a>'}).join('');"
@@ -317,8 +321,9 @@ def novidades_html(q, titulo=None, maximo=8):
            ".nvd-i img{width:100%;height:100%;object-fit:contain;transform:scale(1.25)}.nvd-c strong{font-weight:500;font-size:.9rem;line-height:1.3}"
            ".nvd-c .price{color:var(--brass);margin-top:auto}</style>")
     return (f'<section class="box nvd" data-q="{html.escape(q)}" hidden><h2>{html.escape(titulo)}</h2>{css}<div class="nvd-g"></div>'
-            f'<p class="m small">Vê tudo o que chegou nas <a href="{NOVIDADES}/" target="_blank" rel="noopener">Novidades Weatherlight</a>.</p></section>'
-            f'<script>{js}</script>')
+            + (f'<p class="m small">See everything that arrived in <a href="{NOVIDADES}/en/" target="_blank" rel="noopener">Weatherlight New Arrivals</a>, or browse the <a href="https://www.weatherlightgames.pt/" target="_blank" rel="noopener">online store</a> (in Portuguese).</p></section>' if lingua == "en" else
+               f'<p class="m small">Vê tudo o que chegou nas <a href="{NOVIDADES}/" target="_blank" rel="noopener">Novidades Weatherlight</a>.</p></section>')
+            + f'<script>{js}</script>')
 
 
 # Termos de cada jogo para a caixa de produtos nas páginas dos jogos
