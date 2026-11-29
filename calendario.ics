@@ -10,47 +10,47 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-02-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261202T160000Z
 DTEND:20261202T190000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
+DESCRIPTION:Código Companion: GX2WW3V\nDetalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-magic-modern@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261202T200000Z
 DTEND:20261202T230000Z
 SUMMARY:Modern · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/modern/
+DESCRIPTION:Código Companion: NMYXPPY\nDetalhes: https://eventos.weatherlightgames.pt/magic/modern/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/modern/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-ygo-duelist-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261202T200000Z
 DTEND:20261202T230000Z
 SUMMARY:Duelist Lounge · Yu-Gi-Oh! (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
+DESCRIPTION:Inscrição: https://neuron.konami.net/link/5guet2h30zik462n\nDetalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261202T203000Z
 DTEND:20261202T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
+DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685121\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-digi-bt27-ignition-of-x-release-event@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261204T190000Z
 DTEND:20261204T220000Z
 SUMMARY:BT27 Ignition of X Release Event · Digimon Card Game (Weatherlight)
@@ -60,27 +60,27 @@ URL:https://eventos.weatherlightgames.pt/digimon/bt27-ignition-of-x-release-even
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-rift-nexus-night@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261204T200000Z
 DTEND:20261204T230000Z
 SUMMARY:Nexus Night · Riftbound: League of Legends TCG (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-night/
+DESCRIPTION:Inscrição: https://playriftbound.com/en-US/events/117699699365649831\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-night/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/riftbound/nexus-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-gundam-pilot-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261204T210000Z
 DTEND:20261205T000000Z
 SUMMARY:Pilot Lounge · Gundam Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
+DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685441\nDetalhes: https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-ttrpg-liveplay-os-reinos-do-a-car@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261205T160000Z
 DTEND:20261205T190000Z
 SUMMARY:Liveplay Os Reinos do Açúcar · TTRPG Liveplay (Weatherlight)
@@ -90,17 +90,17 @@ URL:https://eventos.weatherlightgames.pt/ttrpg/liveplay-os-reinos-do-acucar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-magic-booster-draft-reality-fracture@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261206T150000Z
 DTEND:20261206T180000Z
 SUMMARY:Booster Draft Reality Fracture · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/
+DESCRIPTION:Código Companion: 723JZZZ\nDetalhes: https://eventos.weatherlightgames.pt/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-poke-weekly-league@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261206T150000Z
 DTEND:20261206T180000Z
 SUMMARY:Weekly League · Pokémon TCG (Weatherlight)
@@ -110,27 +110,27 @@ URL:https://eventos.weatherlightgames.pt/pokemon/weekly-league/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-op-pirate-party@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261206T150000Z
 DTEND:20261206T180000Z
 SUMMARY:Pirate Party · One Piece Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-party/
+DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685126\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-party/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/one-piece/pirate-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-rift-nexus-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261206T150000Z
 DTEND:20261206T180000Z
 SUMMARY:Nexus Afternoon · Riftbound: League of Legends TCG (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/
+DESCRIPTION:Inscrição: https://playriftbound.com/en-US/events/117699697508004702\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-poke-league-cup-1@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261129T100000Z
 DTEND:20261129T130000Z
 SUMMARY:League Cup #1 · Pokémon TCG (Weatherlight)
@@ -140,7 +140,7 @@ URL:https://eventos.weatherlightgames.pt/pokemon/league-cup-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-poke-league-challenge-novembro@eventos.weatherlightgames.pt
-DTSTAMP:20261129T121510Z
+DTSTAMP:20261129T122225Z
 DTSTART:20261129T170000Z
 DTEND:20261129T200000Z
 SUMMARY:League Challenge Novembro · Pokémon TCG (Weatherlight)

@@ -29,7 +29,8 @@
       0.5,
       0.45,
       0.95
-     ]
+     ],
+     "companion": "GX2WW3V"
     },
     {
      "hora": "20:00",
@@ -45,7 +46,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Store Credit (Modern)"
+     "modelo": "Store Credit (Modern)",
+     "companion": "NMYXPPY"
     },
     {
      "hora": "20:00",
@@ -60,7 +62,8 @@
       0.5,
       0.45,
       0.95
-     ]
+     ],
+     "inscricao": "https://neuron.konami.net/link/5guet2h30zik462n"
     },
     {
      "hora": "20:30",
@@ -76,7 +79,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pirate Lounge (Standard)"
+     "modelo": "Pirate Lounge (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685121"
     }
    ]
   },
@@ -117,7 +121,8 @@
       0.43,
       0.93
      ],
-     "modelo": "Nexus Night (Semanal)"
+     "modelo": "Nexus Night (Semanal)",
+     "inscricao": "https://playriftbound.com/en-US/events/117699699365649831"
     },
     {
      "hora": "21:00",
@@ -133,7 +138,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pilot Lounge (Semanal)"
+     "modelo": "Pilot Lounge (Semanal)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685441"
     }
    ]
   },
@@ -182,7 +188,8 @@
       0.445,
       0.945
      ],
-     "modelo": "Booster Draft"
+     "modelo": "Booster Draft",
+     "companion": "723JZZZ"
     },
     {
      "hora": "15:00",
@@ -213,7 +220,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pirate Party (Standard)"
+     "modelo": "Pirate Party (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685126"
     },
     {
      "hora": "15:00",
@@ -229,7 +237,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Nexus Afternoon (Fim de semana)"
+     "modelo": "Nexus Afternoon (Fim de semana)",
+     "inscricao": "https://playriftbound.com/en-US/events/117699697508004702"
     }
    ]
   }
