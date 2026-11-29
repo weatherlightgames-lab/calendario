@@ -9,23 +9,23 @@ X-WR-CALDESC:Eventos da Weatherlight em Évora
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-11-25-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261128T161033Z
-DTSTART:20261125T203000Z
-DTEND:20261125T233000Z
+UID:2026-12-02-op-pirate-lounge@eventos.weatherlightgames.pt
+DTSTAMP:20261129T121510Z
+DTSTART:20261202T203000Z
+DTEND:20261202T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
-DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8349254\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-28-op-heroines-battle-vol-2@eventos.weatherlightgames.pt
-DTSTAMP:20261128T161033Z
-DTSTART:20261128T150000Z
-DTEND:20261128T180000Z
-SUMMARY:Heroines Battle Vol.2 · One Piece Card Game (Weatherlight)
-DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/6745739\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/heroines-battle-vol-2/
+UID:2026-12-06-op-pirate-party@eventos.weatherlightgames.pt
+DTSTAMP:20261129T121510Z
+DTSTART:20261206T150000Z
+DTEND:20261206T180000Z
+SUMMARY:Pirate Party · One Piece Card Game (Weatherlight)
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-party/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
-URL:https://eventos.weatherlightgames.pt/one-piece/heroines-battle-vol-2/
+URL:https://eventos.weatherlightgames.pt/one-piece/pirate-party/
 END:VEVENT
 END:VCALENDAR

@@ -742,5 +742,23 @@
   "substitui": [
    "Tamer Party"
   ]
+ },
+ {
+  "iso": "2026-12-05",
+  "hora": "16:00",
+  "jogo": "ttrpg",
+  "nome_jogo": "TTRPG Liveplay",
+  "evento": "Liveplay Os Reinos do Açúcar",
+  "preco": 5,
+  "modelo": "Liveplay",
+  "arte": "reinos-acucar",
+  "story": "reinos-acucar",
+  "recorte": [
+   0.5,
+   0.5,
+   1.0
+  ],
+  "inscricao": "https://www.weatherlightgames.pt/product/bilhete-liveplay-os-reinos-do-acucar-5-de-dezembro",
+  "tipo": "Liveplay"
  }
 ]

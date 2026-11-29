@@ -291,7 +291,7 @@ main a:not(.card),footer a{{color:var(--link)}}
 
 # ---------- Página de cada jogo: /<jogo>/ (destino dos links das páginas de marca da loja) ----------
 PASTA={"magic":"magic","poke":"pokemon","op":"one-piece","ygo":"yu-gi-oh","rift":"riftbound","digi":"digimon",
-       "gundam":"gundam","assemble":"gundam-assemble","champ":"pokemon-champions","cyber":"cyberpunk","lorcana":"lorcana","swu":"star-wars"}
+       "gundam":"gundam","assemble":"gundam-assemble","champ":"pokemon-champions","cyber":"cyberpunk","lorcana":"lorcana","swu":"star-wars","ttrpg":"ttrpg"}
 # ---------------- produtos do site das novidades ----------------
 NOVIDADES = "https://novidades.weatherlightgames.pt"
 
@@ -328,7 +328,7 @@ def novidades_html(q, titulo=None, maximo=8, lingua="pt", variado=False):
 
 # Termos de cada jogo para a caixa de produtos nas páginas dos jogos
 NOV_JOGO = {"magic": "Magic", "poke": "Pok[eé]mon (TCG|Trading|Card|Booster|Elite|ETB|Scarlet|Mega)", "op": "One Piece Card Game", "ygo": "Yu-?Gi-?Oh",
-            "rift": "Riftbound", "digi": "Digimon", "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "cyber": "Cyberpunk"}
+            "rift": "Riftbound", "digi": "Digimon", "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "cyber": "Cyberpunk", "ttrpg": "TTRPG Liveplay"}
 
 
 def gerar_jogos(SER,DET,S,style,fonts,css2):

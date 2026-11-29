@@ -27,10 +27,10 @@ DISCORD='https://discord.gg/HTCZeJZuVk'
 ADDR={"@type":"Place","name":"Weatherlight Games & Collectibles","address":{"@type":"PostalAddress","streetAddress":"Rua Frei José Maria Évora, Nº2","postalCode":"7005-495","addressLocality":"Évora","addressCountry":"PT"}}
 ORG={"@type":"Organization","name":"Weatherlight Games & Collectibles","url":"https://www.weatherlightgames.pt",
      "sameAs":["https://www.instagram.com/weatherlightgames/","https://www.facebook.com/weatherlightgames","https://www.tiktok.com/@weatherlightcollectibles",DISCORD]}
-LOGOS={"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141)}
+LOGOS={"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141),"ttrpg":(432,160)}
 def logo(g,alt=''):
     w,h=LOGOS[g]; return f'<img src="/img/logos/{g}.webp" alt="{html.escape(alt)}" width="{w}" height="{h}" loading="lazy">'
-JOGOS={"magic":"Magic","poke":"Pokémon","op":"One Piece","ygo":"Yu-Gi-Oh!","rift":"Riftbound","digi":"Digimon","gundam":"Gundam","assemble":"Gundam Assemble","champ":"Pokémon Champions","cyber":"Cyberpunk","lorcana":"Lorcana","swu":"Star Wars"}
+JOGOS={"magic":"Magic","poke":"Pokémon","op":"One Piece","ygo":"Yu-Gi-Oh!","rift":"Riftbound","digi":"Digimon","gundam":"Gundam","assemble":"Gundam Assemble","champ":"Pokémon Champions","cyber":"Cyberpunk","lorcana":"Lorcana","swu":"Star Wars","ttrpg":"TTRPG"}
 
 def modelo(e):
     """Texto de detalhes: 'modelo' explícito, senão o nome do evento, senão um título único 'Evento (…)'."""
@@ -63,7 +63,9 @@ def inscricao(e):
     u=e.get('inscricao')
     if u and not e.get('esgotado'):
         pl=plataforma(u)
-        h+=(f'<a class="insc" href="{html.escape(u)}" target="_blank" rel="noopener"'
+        if 'weatherlightgames.pt' in u:
+            h+=(f'<a class="insc" href="{html.escape(u)}" target="_blank" rel="noopener" title="Comprar bilhete na loja online">Comprar bilhete · Loja online<span aria-hidden="true">↗</span></a>'); u=None
+        if u: h+=(f'<a class="insc" href="{html.escape(u)}" target="_blank" rel="noopener"'
             f'{f" title=\"Inscreve-te na {pl}\"" if pl else ""}>Inscreve-te{f" · {pl}" if pl else ""}<span aria-hidden="true">↗</span></a>')
     r=e.get('reserva')
     if r and not e.get('esgotado'):

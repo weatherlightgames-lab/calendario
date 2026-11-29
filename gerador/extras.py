@@ -99,7 +99,7 @@ def especiais(DET, FUT, inscricao):
         cal = f.get('_cal', '') if not passou else ''
         fx = fmt_mtg(fmt) if g == 'magic' and fmt else None
         insc = APPS.get(g, '') + (GRATIS if float(f['preco']) == 0 else PAGA) if g in APPS else (GRATIS.strip() if float(f['preco']) == 0 else PAGA.strip())
-        if f.get('inscricao'): insc += f' Inscreve-te já <a href="{html.escape(f["inscricao"])}">aqui</a>.'
+        if f.get('inscricao'): insc += (f' Compra o teu bilhete <a href="{html.escape(f["inscricao"])}">aqui</a>.' if 'weatherlightgames.pt' in f['inscricao'] else f' Inscreve-te já <a href="{html.escape(f["inscricao"])}">aqui</a>.')
         perg = [("Quando e onde é?", f"{quando}, aqui na <a href=\"{MAPS}\">Weatherlight</a>, em Évora (Rua Frei José Maria Évora, Nº2)."),
                 ("Como me posso inscrever?", insc)]
         if fmt: perg.insert(1, ("Que formato se joga?", html.escape(fmt) + '. ' + (fx[1] + ' ' if fx else '') + f'Se algum termo for novo para ti, o <a href="{GL}">Glossário</a> explica tudo.'))
@@ -169,7 +169,7 @@ def especiais(DET, FUT, inscricao):
 
 # ---------------- página "Primeira vez na Weatherlight" ----------------
 STARTER_URL = 'https://www.weatherlightgames.pt/search?q=Starter'   # pesquisa de Starter Decks no site da loja
-LOGO_DIM = {"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141)}
+LOGO_DIM = {"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141),"ttrpg":(432,160)}
 NOMES = {"magic": "Magic: The Gathering", "poke": "Pokémon TCG", "op": "One Piece Card Game", "digi": "Digimon Card Game",
          "gundam": "Gundam Card Game", "ygo": "Yu-Gi-Oh!", "rift": "Riftbound", "cyber": "Cyberpunk TCG"}
 
@@ -408,7 +408,7 @@ def url_esp(e): return f"/{PASTA.get(e['jogo'], e['jogo'])}/{e.get('_slug') or (
 
 
 CURTO = {"magic": "Magic", "poke": "Pokémon", "op": "One Piece", "ygo": "Yu-Gi-Oh!", "rift": "Riftbound", "digi": "Digimon",
-         "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "champ": "Pokémon Champions", "cyber": "Cyberpunk"}
+         "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "champ": "Pokémon Champions", "cyber": "Cyberpunk", "ttrpg": "TTRPG Liveplay"}
 
 
 def arquivo(semanas, ESP, RECAP):
