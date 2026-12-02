@@ -3,6 +3,7 @@ name: IndexNow
 on:
   push:
     branches: [main]
+  workflow_dispatch:   # à mão: envia todas as páginas do sitemap
 permissions:
   contents: read
 jobs:
@@ -15,4 +16,4 @@ jobs:
       - name: Esperar pela publicação do GitHub Pages
         run: sleep 90
       - name: Enviar páginas alteradas
-        run: python3 ferramentas/indexnow.py https://eventos.weatherlightgames.pt ${{ github.event.before }}
+        run: python3 ferramentas/indexnow.py https://eventos.weatherlightgames.pt ${{ github.event_name == 'workflow_dispatch' && 'tudo' || github.event.before }}
