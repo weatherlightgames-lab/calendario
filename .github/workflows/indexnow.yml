@@ -1,0 +1,18 @@
+name: IndexNow
+# Sempre que o calendário é publicado, avisa o Bing (e outros motores) das páginas que mudaram.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Esperar pela publicação do GitHub Pages
+        run: sleep 90
+      - name: Enviar páginas alteradas
+        run: python3 ferramentas/indexnow.py https://eventos.weatherlightgames.pt ${{ github.event.before }}
