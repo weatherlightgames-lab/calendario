@@ -285,7 +285,7 @@ main a:not(.card),footer a{{color:var(--link)}}
     URLS[:]=urls
     open(os.path.join(RAIZ,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
         ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
-    open(os.path.join(RAIZ,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
+    open(os.path.join(RAIZ,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nDisallow: /ics/\n\nSitemap: {BASE}/sitemap.xml\n')
     return len(SER)
 
 

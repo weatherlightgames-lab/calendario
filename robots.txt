@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /ics/
 
 Sitemap: https://eventos.weatherlightgames.pt/sitemap.xml
