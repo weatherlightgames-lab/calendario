@@ -114,7 +114,7 @@ def pagina(SER, FUT):
     <span class="crumbs"><a href="/">Calendário Weatherlight</a> › English</span>
     <h1>Game store in <em>Évora</em>, Portugal</h1>
     <p class="sub">Trading cards, anime figures, Gunpla and collectibles, plus weekly tournaments, at Weatherlight</p>
-    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
+    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://anime.weatherlightgames.pt/en/">🌸 Anime figures</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
   </div>
 </header>
 <div class="faixa"><img src="/img/fachada.webp" alt="The front of the Weatherlight Games shop on Rua Frei José Maria Évora, Évora" style="object-position:50% 75%" fetchpriority="high"></div>
@@ -124,6 +124,7 @@ def pagina(SER, FUT):
       <p class="m">Weatherlight Games &amp; Collectibles is a game store in the centre of Évora, open since 2020. Come in for trading card games (Pokémon TCG, Magic: The Gathering, One Piece Card Game, Yu-Gi-Oh!, Digimon, Gundam, Riftbound and more, mostly in English), anime figures, Gunpla and other model kits, miniatures, board games, sleeves and accessories. Look for the white building with Pikachu, Luffy and Yugi in the windows!</p>
       <p class="m">Want to play too? We run around 15 events a week, from relaxed weekly events to official tournaments, and visitors are always welcome. Our whole team speaks English, and English cards are allowed in most official tournaments in Portugal.</p></section>
     {series.novidades_html(".", "Latest arrivals", 10, "en", True)}
+    <p class="m small">Into anime? See every figure, Blind Box and plushie in stock on <a href="https://anime.weatherlightgames.pt/en/">Anime in Évora</a>.</p>
     <section class="box"><h2>Weekly events</h2><ul class="evl">{linhas}</ul>
       <p class="m small">Holidays and schedule changes are announced in the <a href="/">weekly calendar</a> (in Portuguese, with dates and times).</p></section>
     {f'<section class="box"><h2>Upcoming special events</h2><ul class="evl">{esp}</ul></section>' if esp else ''}
