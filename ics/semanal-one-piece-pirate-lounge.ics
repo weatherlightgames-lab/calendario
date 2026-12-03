@@ -22,9 +22,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-one-piece-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261202T153012Z
-DTSTART;TZID=Europe/Lisbon:20261202T203000
-DTEND;TZID=Europe/Lisbon:20261202T233000
+DTSTAMP:20261203T185018Z
+DTSTART;TZID=Europe/Lisbon:20261209T203000
+DTEND;TZID=Europe/Lisbon:20261209T233000
 RRULE:FREQ=WEEKLY;BYDAY=WE
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
 DESCRIPTION:Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em https://eventos.weatherlightgames.pt/\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/

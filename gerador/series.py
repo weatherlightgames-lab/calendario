@@ -105,6 +105,7 @@ BASE_DB=json.load(open(os.path.join(AQUI,'base.json')))
 MARCAS=json.load(open(os.path.join(AQUI,'marcas.json')))
 # Páginas-pilar no site principal por jogo (ex.: O Universo Gundam na Weatherlight), em universos.json
 _UP=os.path.join(AQUI,'universos.json'); UNIVERSOS=json.load(open(_UP)) if os.path.exists(_UP) else {}
+ANIME_JOGO={'op':'one-piece'}  # jogos com página no Anime em Évora
 def universo_card(g):
     u=UNIVERSOS.get(g)
     return (f'<a class="card" href="{u["url"]}" target="_blank" rel="noopener"><strong>{html.escape(u["titulo"])}</strong><span>{html.escape(u["resumo"])}</span><em>Ver no site ↗</em></a>' if u else '')
@@ -402,7 +403,7 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
     <span class="crumbs"><a href="/">Calendário Weatherlight</a> › {html.escape(nome)}</span>
     <h1>Eventos de {html.escape(nome)} <em>em Évora</em></h1>
     <p class="sub">Não percas estes eventos na Weatherlight, no Alentejo</p>
-    {f'<a class="hd-cta" href="{marca}">Produtos de {html.escape(nome)} na loja ↗</a>' if marca else ''}{f'<a class="hd-cta" href="{UNIVERSOS[g]["url"]}">🤖 {html.escape(UNIVERSOS[g]["titulo"])} ↗</a>' if g in UNIVERSOS else ''}
+    {f'<a class="hd-cta" href="{marca}">Produtos de {html.escape(nome)} na loja ↗</a>' if marca else ''}{f'<a class="hd-cta" href="{UNIVERSOS[g]["url"]}">🤖 {html.escape(UNIVERSOS[g]["titulo"])} ↗</a>' if g in UNIVERSOS else ''}{f'<a class="hd-cta" href="https://anime.weatherlightgames.pt/{ANIME_JOGO[g]}/">🌸 Figuras e produtos do anime ↗</a>' if g in ANIME_JOGO else ''}
     <p class="subcal" id="subscrever">📅 Subscreve os eventos de {html.escape(nome)}: <a href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Feventos.weatherlightgames.pt%2F{pasta}%2Fcalendario.ics">Google</a> · <a href="webcal://eventos.weatherlightgames.pt/{pasta}/calendario.ics">Apple / Outlook</a></p>
   </div>
 </header>
