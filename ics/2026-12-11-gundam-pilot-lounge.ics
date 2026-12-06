@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-11-gundam-pilot-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261206T111334Z
+DTSTAMP:20261206T165754Z
 DTSTART:20261211T210000Z
 DTEND:20261212T000000Z
 SUMMARY:Pilot Lounge · Gundam Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
+DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685439\nDetalhes: https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/gundam/pilot-lounge/
 END:VEVENT

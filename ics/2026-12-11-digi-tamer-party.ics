@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-11-digi-tamer-party@eventos.weatherlightgames.pt
-DTSTAMP:20261206T111334Z
+DTSTAMP:20261206T165754Z
 DTSTART:20261211T200000Z
 DTEND:20261211T230000Z
 SUMMARY:Tamer Party · Digimon Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/digimon/tamer-party/
+DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685223\nDetalhes: https://eventos.weatherlightgames.pt/digimon/tamer-party/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/digimon/tamer-party/
 END:VEVENT
