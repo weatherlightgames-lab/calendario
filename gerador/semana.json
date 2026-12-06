@@ -29,7 +29,8 @@
       0.5,
       0.45,
       0.95
-     ]
+     ],
+     "companion": "NMYVVP7"
     },
     {
      "hora": "20:00",
@@ -45,7 +46,8 @@
       0.47,
       0.97
      ],
-     "modelo": "Store Credit (Modern)"
+     "modelo": "Store Credit (Modern)",
+     "companion": "PPEXZZN"
     },
     {
      "hora": "20:00",
@@ -60,7 +62,8 @@
       0.5,
       0.45,
       0.95
-     ]
+     ],
+     "inscricao": "https://neuron.konami.net/link/07khwrahbtxecfrv"
     },
     {
      "hora": "20:30",
@@ -76,7 +79,8 @@
       0.43,
       0.93
      ],
-     "modelo": "Pirate Lounge (Standard)"
+     "modelo": "Pirate Lounge (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685122"
     }
    ]
   },
@@ -100,7 +104,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Nexus Night (Semanal)"
+     "modelo": "Nexus Night (Semanal)",
+     "inscricao": "https://playriftbound.com/events/117739135449689322"
     },
     {
      "hora": "20:00",
@@ -115,7 +120,8 @@
       0.5,
       0.45,
       0.95
-     ]
+     ],
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685223"
     },
     {
      "hora": "21:00",
@@ -131,7 +137,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pilot Lounge (Semanal)"
+     "modelo": "Pilot Lounge (Semanal)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685439"
     }
    ]
   },
@@ -155,7 +162,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Store Treasure Cup"
+     "modelo": "Store Treasure Cup",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8727682"
     },
     {
      "hora": "15:00",
@@ -171,7 +179,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Night City Brawl (Semanal)"
+     "modelo": "Night City Brawl (Semanal)",
+     "inscricao": "https://melee.gg/Tournament/View/522734"
     },
     {
      "hora": "15:00",
@@ -202,7 +211,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pilot Party (Fim de semana)"
+     "modelo": "Pilot Party (Fim de semana)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685442"
     }
    ]
   },

@@ -10,21 +10,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-09-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261206T111334Z
+DTSTAMP:20261206T113114Z
 DTSTART:20261209T160000Z
 DTEND:20261209T190000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
+DESCRIPTION:Código Companion: NMYVVP7\nDetalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-magic-modern@eventos.weatherlightgames.pt
-DTSTAMP:20261206T111334Z
+DTSTAMP:20261206T113114Z
 DTSTART:20261209T200000Z
 DTEND:20261209T230000Z
 SUMMARY:Modern · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/modern/
+DESCRIPTION:Código Companion: PPEXZZN\nDetalhes: https://eventos.weatherlightgames.pt/magic/modern/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/modern/
 END:VEVENT
