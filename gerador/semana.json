@@ -1,19 +1,19 @@
 {
- "semana": "Semana de 2 a 6 de dezembro",
+ "semana": "Semana de 9 a 13 de dezembro",
  "introducao": [
-  "O último mês do ano chega com eventos muito especiais! ✨",
-  "De Digimon a Magic, com One Piece, Pokémon, Riftbound, Yu-Gi-Oh, Gundam e o nosso primeiro Liveplay de TTRPG a juntarem-se à festa, há espaço para todos os teus hobbies favoritos! 🙌"
+  "Caminhamos para o final do ano com mais eventos na Weatherlight! ❄️",
+  "De One Piece a Daggerheart, com Magic, Pokémon, Riftbound, Yu-Gi-Oh, Digimon, Gundam e Cyberpunk a juntarem-se à festa, há espaço para todos os teus hobbies favoritos! 🙌"
  ],
  "destaques": [
-  "O Release Event de BT27 Ignition of X chega ao Digimon na Sexta! 👾",
-  "Sábado a loja recebe o Liveplay Os Reinos do Açúcar - garante já o teu bilhete! ❄️"
+  "A Store Treasure Cup chega ao One Piece no Sábado - vem lutar pela Alt-Art exclusiva! 🏴‍☠️",
+  "Domingo há mesas de Daggerheart para iniciantes - reserva já a tua vaga! 🎲"
  ],
  "intro_modo": "curta",
  "dias": [
   {
    "dia": "Quarta-feira",
-   "data": "2 de dezembro",
-   "iso": "2026-12-02",
+   "data": "9 de dezembro",
+   "iso": "2026-12-09",
    "fuso": "+00:00",
    "eventos": [
     {
@@ -24,13 +24,12 @@
      "preco": 0,
      "esgotado": false,
      "arte": "commander",
-     "story": "s02-01",
+     "story": "s09-01",
      "recorte": [
       0.5,
       0.45,
       0.95
-     ],
-     "companion": "GX2WW3V"
+     ]
     },
     {
      "hora": "20:00",
@@ -40,14 +39,13 @@
      "preco": 6,
      "esgotado": false,
      "arte": "modern",
-     "story": "s02-02",
+     "story": "s09-02",
      "recorte": [
-      0.5,
-      0.45,
-      0.95
+      0.78,
+      0.47,
+      0.97
      ],
-     "modelo": "Store Credit (Modern)",
-     "companion": "NMYXPPY"
+     "modelo": "Store Credit (Modern)"
     },
     {
      "hora": "20:00",
@@ -57,13 +55,12 @@
      "preco": 5,
      "esgotado": false,
      "arte": "duelist",
-     "story": "s02-03",
+     "story": "s09-03",
      "recorte": [
       0.5,
       0.45,
       0.95
-     ],
-     "inscricao": "https://neuron.konami.net/link/5guet2h30zik462n"
+     ]
     },
     {
      "hora": "20:30",
@@ -73,40 +70,22 @@
      "preco": 5.5,
      "esgotado": false,
      "arte": "pirate",
-     "story": "s02-04",
+     "story": "s09-04",
      "recorte": [
-      0.5,
-      0.45,
-      0.95
+      0.72,
+      0.43,
+      0.93
      ],
-     "modelo": "Pirate Lounge (Standard)",
-     "inscricao": "https://www.bandai-tcg-plus.com/event/8685121"
+     "modelo": "Pirate Lounge (Standard)"
     }
    ]
   },
   {
    "dia": "Sexta-feira",
-   "data": "4 de dezembro",
-   "iso": "2026-12-04",
+   "data": "11 de dezembro",
+   "iso": "2026-12-11",
    "fuso": "+00:00",
    "eventos": [
-    {
-     "hora": "19:00",
-     "jogo": "digi",
-     "nome_jogo": "Digimon Card Game",
-     "evento": "BT27 Ignition of X Release Event",
-     "preco": 30,
-     "esgotado": false,
-     "arte": "bt27",
-     "story": "s02-05",
-     "recorte": [
-      0.5,
-      0.45,
-      0.95
-     ],
-     "modelo": "Release Event (Digimon)",
-     "inscricao": "https://www.bandai-tcg-plus.com/event/7118234"
-    },
     {
      "hora": "20:00",
      "jogo": "rift",
@@ -115,14 +94,28 @@
      "preco": 6.5,
      "esgotado": false,
      "arte": "nexus-night",
-     "story": "s02-06",
+     "story": "s09-05",
      "recorte": [
-      0.62,
-      0.43,
-      0.93
+      0.5,
+      0.45,
+      0.95
      ],
-     "modelo": "Nexus Night (Semanal)",
-     "inscricao": "https://playriftbound.com/en-US/events/117699699365649831"
+     "modelo": "Nexus Night (Semanal)"
+    },
+    {
+     "hora": "20:00",
+     "jogo": "digi",
+     "nome_jogo": "Digimon Card Game",
+     "evento": "Tamer Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "tamer",
+     "story": "s09-06",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ]
     },
     {
      "hora": "21:00",
@@ -132,64 +125,53 @@
      "preco": 5.5,
      "esgotado": false,
      "arte": "pilot-lounge",
-     "story": "s02-07",
+     "story": "s09-07",
      "recorte": [
       0.5,
       0.45,
       0.95
      ],
-     "modelo": "Pilot Lounge (Semanal)",
-     "inscricao": "https://www.bandai-tcg-plus.com/event/8685441"
+     "modelo": "Pilot Lounge (Semanal)"
     }
    ]
   },
   {
    "dia": "Sábado",
-   "data": "5 de dezembro",
-   "iso": "2026-12-05",
-   "fuso": "+00:00",
-   "eventos": [
-    {
-     "hora": "16:00",
-     "jogo": "ttrpg",
-     "nome_jogo": "TTRPG Liveplay",
-     "evento": "Liveplay Os Reinos do Açúcar",
-     "preco": 5,
-     "esgotado": false,
-     "arte": "reinos-acucar",
-     "story": "s02-08",
-     "recorte": [
-      0.38,
-      0.645,
-      1.0
-     ],
-     "modelo": "Liveplay",
-     "inscricao": "https://www.weatherlightgames.pt/product/bilhete-liveplay-os-reinos-do-acucar-5-de-dezembro"
-    }
-   ]
-  },
-  {
-   "dia": "Domingo",
-   "data": "6 de dezembro",
-   "iso": "2026-12-06",
+   "data": "12 de dezembro",
+   "iso": "2026-12-12",
    "fuso": "+00:00",
    "eventos": [
     {
      "hora": "15:00",
-     "jogo": "magic",
-     "nome_jogo": "Magic: The Gathering",
-     "evento": "Booster Draft Reality Fracture",
-     "preco": 17.5,
+     "jogo": "op",
+     "nome_jogo": "One Piece Card Game",
+     "evento": "Store Treasure Cup",
+     "preco": 15,
      "esgotado": false,
-     "arte": "draft-rf",
-     "story": "s02-09",
+     "arte": "treasure-cup",
+     "story": "s09-08",
      "recorte": [
-      0.3,
-      0.445,
-      0.945
+      0.6,
+      0.45,
+      0.95
      ],
-     "modelo": "Booster Draft",
-     "companion": "723JZZZ"
+     "modelo": "Store Treasure Cup"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "cyber",
+     "nome_jogo": "Cyberpunk TCG",
+     "evento": "Night City Brawl",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "nightcity",
+     "story": "s09-09",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Night City Brawl (Semanal)"
     },
     {
      "hora": "15:00",
@@ -199,46 +181,53 @@
      "preco": 6.5,
      "esgotado": false,
      "arte": "weekly-league",
-     "story": "s02-10",
+     "story": "s09-10",
      "recorte": [
-      0.72,
-      0.55,
-      1.0
+      0.45,
+      0.48,
+      0.98
      ]
     },
     {
-     "hora": "15:00",
-     "jogo": "op",
-     "nome_jogo": "One Piece Card Game",
-     "evento": "Pirate Party",
+     "hora": "18:00",
+     "jogo": "gundam",
+     "nome_jogo": "Gundam Card Game",
+     "evento": "Pilot Party",
      "preco": 5.5,
      "esgotado": false,
-     "arte": "pirate-party",
-     "story": "s02-11",
+     "arte": "pilot-party",
+     "story": "s09-11",
      "recorte": [
       0.5,
       0.45,
       0.95
      ],
-     "modelo": "Pirate Party (Standard)",
-     "inscricao": "https://www.bandai-tcg-plus.com/event/8685126"
-    },
+     "modelo": "Pilot Party (Fim de semana)"
+    }
+   ]
+  },
+  {
+   "dia": "Domingo",
+   "data": "13 de dezembro",
+   "iso": "2026-12-13",
+   "fuso": "+00:00",
+   "eventos": [
     {
      "hora": "15:00",
-     "jogo": "rift",
-     "nome_jogo": "Riftbound: League of Legends TCG",
-     "evento": "Nexus Afternoon",
-     "preco": 6.5,
+     "jogo": "ttrpg",
+     "nome_jogo": "TTRPG",
+     "evento": "Daggerheart Learn-to-Play",
+     "preco": 0,
      "esgotado": false,
-     "arte": "nexus-afternoon",
-     "story": "s02-12",
+     "arte": "daggerheart",
+     "story": "s09-12",
      "recorte": [
-      0.5,
-      0.45,
-      0.95
+      0.42,
+      0.44,
+      0.94
      ],
-     "modelo": "Nexus Afternoon (Fim de semana)",
-     "inscricao": "https://playriftbound.com/en-US/events/117699697508004702"
+     "modelo": "Daggerheart Learn-to-Play",
+     "logo": "daggerheart"
     }
    ]
   }

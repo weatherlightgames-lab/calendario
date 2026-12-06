@@ -1,0 +1,237 @@
+{
+ "semana": "Semana de 9 a 13 de dezembro",
+ "introducao": [
+  "Caminhamos para o final do ano com mais eventos na Weatherlight! ❄️",
+  "De One Piece a Daggerheart, com Magic, Pokémon, Riftbound, Yu-Gi-Oh, Digimon, Gundam e Cyberpunk a juntarem-se à festa, há espaço para todos os teus hobbies favoritos! 🙌"
+ ],
+ "destaques": [
+  "A Store Treasure Cup chega ao One Piece no Sábado - vem lutar pela Alt-Art exclusiva! 🏴‍☠️",
+  "Domingo há mesas de Daggerheart para iniciantes - reserva já a tua vaga! 🎲"
+ ],
+ "intro_modo": "curta",
+ "dias": [
+  {
+   "dia": "Quarta-feira",
+   "data": "9 de dezembro",
+   "iso": "2026-12-09",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "16:00",
+     "jogo": "magic",
+     "nome_jogo": "Magic: The Gathering",
+     "evento": "Commander Afternoon",
+     "preco": 0,
+     "esgotado": false,
+     "arte": "commander",
+     "story": "s09-01",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "hora": "20:00",
+     "jogo": "magic",
+     "nome_jogo": "Magic: The Gathering",
+     "evento": "Modern",
+     "preco": 6,
+     "esgotado": false,
+     "arte": "modern",
+     "story": "s09-02",
+     "recorte": [
+      0.78,
+      0.47,
+      0.97
+     ],
+     "modelo": "Store Credit (Modern)"
+    },
+    {
+     "hora": "20:00",
+     "jogo": "ygo",
+     "nome_jogo": "Yu-Gi-Oh!",
+     "evento": "Duelist Lounge",
+     "preco": 5,
+     "esgotado": false,
+     "arte": "duelist",
+     "story": "s09-03",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "hora": "20:30",
+     "jogo": "op",
+     "nome_jogo": "One Piece Card Game",
+     "evento": "Pirate Lounge",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pirate",
+     "story": "s09-04",
+     "recorte": [
+      0.72,
+      0.43,
+      0.93
+     ],
+     "modelo": "Pirate Lounge (Standard)"
+    }
+   ]
+  },
+  {
+   "dia": "Sexta-feira",
+   "data": "11 de dezembro",
+   "iso": "2026-12-11",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "20:00",
+     "jogo": "rift",
+     "nome_jogo": "Riftbound: League of Legends TCG",
+     "evento": "Nexus Night",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "nexus-night",
+     "story": "s09-05",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Nexus Night (Semanal)"
+    },
+    {
+     "hora": "20:00",
+     "jogo": "digi",
+     "nome_jogo": "Digimon Card Game",
+     "evento": "Tamer Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "tamer",
+     "story": "s09-06",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "hora": "21:00",
+     "jogo": "gundam",
+     "nome_jogo": "Gundam Card Game",
+     "evento": "Pilot Lounge",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pilot-lounge",
+     "story": "s09-07",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Pilot Lounge (Semanal)"
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "data": "12 de dezembro",
+   "iso": "2026-12-12",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "15:00",
+     "jogo": "op",
+     "nome_jogo": "One Piece Card Game",
+     "evento": "Store Treasure Cup",
+     "preco": 15,
+     "esgotado": false,
+     "arte": "treasure-cup",
+     "story": "s09-08",
+     "recorte": [
+      0.6,
+      0.45,
+      0.95
+     ],
+     "modelo": "Store Treasure Cup",
+     "texto": "Pirate! 🏴‍☠️\n\nO Final do Ano traz um evento muito especial no One Piece Card Game! 🏴‍☠️❄️\n\nJunta-te a nós e vem lutar pela carta Alt-Art exclusiva da Store Treasure Cup de Dezembro! ⛵️\n\nCheck-in: 14:30h - 15:00h\nReserva de vagas através da Bandai TCG+\n\nFormato:\nOP18 Standard (Suíço)\nBest-of-1, 30 minutos/ronda + 5 minutos extra time\n\nPreço: 15.00€\n\nPrémios:\n\n1º Lugar - 1 Store Treasure Cup December 2026 Alt-Art Card (OP17-027 Benn.Beckman);\nTop 4 - 1 Event Pack Vol.9;\nTop 8 - 1 Event Pack Vol.8;\nTop X - 1 Booster por jogador.\n\nE AINDA!\n- 1 Booster de participação;\n- 1 Event Pack Vol.8 de participação para todos os participantes;\n- 1 OTP Store Tournament Out-Dez para todos os participantes!"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "cyber",
+     "nome_jogo": "Cyberpunk TCG",
+     "evento": "Night City Brawl",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "nightcity",
+     "story": "s09-09",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Night City Brawl (Semanal)"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "poke",
+     "nome_jogo": "Pokémon TCG",
+     "evento": "Weekly League",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "weekly-league",
+     "story": "s09-10",
+     "recorte": [
+      0.45,
+      0.48,
+      0.98
+     ]
+    },
+    {
+     "hora": "18:00",
+     "jogo": "gundam",
+     "nome_jogo": "Gundam Card Game",
+     "evento": "Pilot Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pilot-party",
+     "story": "s09-11",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Pilot Party (Fim de semana)"
+    }
+   ]
+  },
+  {
+   "dia": "Domingo",
+   "data": "13 de dezembro",
+   "iso": "2026-12-13",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "15:00",
+     "jogo": "ttrpg",
+     "nome_jogo": "TTRPG",
+     "evento": "Daggerheart Learn-to-Play",
+     "preco": 0,
+     "esgotado": false,
+     "arte": "daggerheart",
+     "story": "s09-12",
+     "recorte": [
+      0.42,
+      0.44,
+      0.94
+     ],
+     "modelo": "Daggerheart Learn-to-Play",
+     "logo": "daggerheart",
+     "texto": "Não deixamos acabar o ano sem actividades para a comunidade de jogos narrativos em Évora! ✨\n\nAprende a Jogar Daggerheart - Queres começar a jogar este sistema do momento? Inscreve-te para as mesas de iniciantes de um dos nossos GMs e aprende enquanto jogas! 🎲\n\nFormato:\nMesas de iniciantes com os nossos GMs\n\nPreço: Grátis\n\nReserva de vagas através das nossas redes sociais ou por e-mail.\nVagas limitadas!\n\nJunta-te à comunidade Weatherlight! ⛵️"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weatherlight//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-op-store-treasure-cup@eventos.weatherlightgames.pt
+DTSTAMP:20261206T111334Z
+DTSTART:20261212T150000Z
+DTEND:20261212T180000Z
+SUMMARY:Store Treasure Cup · One Piece Card Game (Weatherlight)
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/store-treasure-cup/
+LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
+URL:https://eventos.weatherlightgames.pt/one-piece/store-treasure-cup/
+END:VEVENT
+END:VCALENDAR

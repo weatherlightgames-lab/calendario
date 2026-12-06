@@ -760,5 +760,40 @@
   ],
   "inscricao": "https://www.weatherlightgames.pt/product/bilhete-liveplay-os-reinos-do-acucar-5-de-dezembro",
   "tipo": "Liveplay"
+ },
+ {
+  "iso": "2026-12-12",
+  "hora": "15:00",
+  "jogo": "op",
+  "nome_jogo": "One Piece Card Game",
+  "evento": "Store Treasure Cup",
+  "preco": 15,
+  "modelo": "Store Treasure Cup",
+  "arte": "treasure-cup",
+  "story": "treasure-cup",
+  "recorte": [
+   0.6,
+   0.45,
+   0.95
+  ],
+  "tipo": "Store Treasure Cup"
+ },
+ {
+  "iso": "2026-12-13",
+  "hora": "15:00",
+  "jogo": "ttrpg",
+  "nome_jogo": "TTRPG",
+  "evento": "Daggerheart Learn-to-Play",
+  "preco": 0,
+  "modelo": "Daggerheart Learn-to-Play",
+  "arte": "daggerheart",
+  "story": "daggerheart",
+  "recorte": [
+   0.42,
+   0.44,
+   0.94
+  ],
+  "logo": "daggerheart",
+  "tipo": "Learn-to-Play"
  }
 ]

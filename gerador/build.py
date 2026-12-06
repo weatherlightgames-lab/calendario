@@ -27,9 +27,9 @@ DISCORD='https://discord.gg/HTCZeJZuVk'
 ADDR={"@type":"Place","name":"Weatherlight Games & Collectibles","address":{"@type":"PostalAddress","streetAddress":"Rua Frei José Maria Évora, Nº2","postalCode":"7005-495","addressLocality":"Évora","addressCountry":"PT"}}
 ORG={"@type":"Organization","name":"Weatherlight Games & Collectibles","url":"https://www.weatherlightgames.pt",
      "sameAs":["https://www.instagram.com/weatherlightgames/","https://www.facebook.com/weatherlightgames","https://www.tiktok.com/@weatherlightcollectibles",DISCORD]}
-LOGOS={"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141),"ttrpg":(432,160)}
-def logo(g,alt=''):
-    w,h=LOGOS[g]; return f'<img src="/img/logos/{g}.webp" alt="{html.escape(alt)}" width="{w}" height="{h}" loading="lazy">'
+LOGOS={"magic":(476,160),"poke":(313,160),"op":(520,134),"ygo":(432,160),"rift":(364,160),"digi":(520,138),"gundam":(348,160),"assemble":(520,160),"champ":(310,160),"cyber":(520,141),"ttrpg":(432,160),"daggerheart":(668,160)}
+def logo(g,alt='',f=None):
+    f=f or g; w,h=LOGOS[f]; return f'<img src="/img/logos/{f}.webp" alt="{html.escape(alt)}" width="{w}" height="{h}" loading="lazy">'
 JOGOS={"magic":"Magic","poke":"Pokémon","op":"One Piece","ygo":"Yu-Gi-Oh!","rift":"Riftbound","digi":"Digimon","gundam":"Gundam","assemble":"Gundam Assemble","champ":"Pokémon Champions","cyber":"Cyberpunk","lorcana":"Lorcana","swu":"Star Wars","ttrpg":"TTRPG"}
 
 def modelo(e):
@@ -203,7 +203,12 @@ for k,v in JOGOS.items():
     ss.sort(key=lambda s_:(ORD.index(s_['dia']),s_['hora']))
     reg+=f'<div class="rg">{chip(k,ss[0]["nome_jogo"])}<ul>'+''.join(reg_li(s_) for s_ in ss)+f'</ul><a class="todos" href="/{ss[0]["slug"].split("/")[0]}/">Todos os eventos →</a></div>'
 regulares=f'<section class="regs"><h2>Eventos regulares</h2><p class="regs-sub">Todas as semanas, à mesma hora. Em feriados e férias, confirma no calendário acima.</p><div class="rgs">{reg}</div></section>'
-chips="".join(f'<button type="button" class="f c-{k}" data-g="{k}" aria-pressed="false" title="{html.escape(v)}">{logo(k,v) if k in LOGOS else html.escape(v)}</button>' for k,v in JOGOS.items() if k in usados)
+_lg={}
+for _d in S['dias']:
+    for _e in _d['eventos']: _lg.setdefault(_e['jogo'],set()).add(_e.get('logo'))
+# logo próprio do evento (ex.: Daggerheart) no filtro, quando todos os eventos desse jogo na semana o têm
+LOGO_SEM={k:next(iter(v)) for k,v in _lg.items() if len(v)==1 and None not in v}
+chips="".join(f'<button type="button" class="f c-{k}" data-g="{k}" aria-pressed="false" title="{html.escape(v)}">{logo(k,v,LOGO_SEM.get(k)) if k in LOGOS else html.escape(v)}</button>' for k,v in JOGOS.items() if k in usados)
 # texto da semana: no cabeçalho só a primeira frase; o resto vai para a caixa dos destaques (intro_modo "destaques") ou fica só no Instagram ("curta")
 MODO=S.get('intro_modo','curta')
 lede=f'<p class="lede">{html.escape(S["introducao"][0])}</p>' if S['introducao'] else ''

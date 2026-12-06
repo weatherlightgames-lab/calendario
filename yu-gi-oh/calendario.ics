@@ -9,12 +9,12 @@ X-WR-CALDESC:Eventos da Weatherlight em Évora
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-02-ygo-duelist-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261204T232555Z
-DTSTART:20261202T200000Z
-DTEND:20261202T230000Z
+UID:2026-12-09-ygo-duelist-lounge@eventos.weatherlightgames.pt
+DTSTAMP:20261206T111334Z
+DTSTART:20261209T200000Z
+DTEND:20261209T230000Z
 SUMMARY:Duelist Lounge · Yu-Gi-Oh! (Weatherlight)
-DESCRIPTION:Inscrição: https://neuron.konami.net/link/5guet2h30zik462n\nDetalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 END:VEVENT

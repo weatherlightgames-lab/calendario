@@ -13,7 +13,7 @@
 - Discord (comunidade): https://discord.gg/HTCZeJZuVk
 
 ## Calendário
-- [Calendário da semana](https://eventos.weatherlightgames.pt/): Semana de 2 a 6 de dezembro, atualizado todas as semanas.
+- [Calendário da semana](https://eventos.weatherlightgames.pt/): Semana de 9 a 13 de dezembro, atualizado todas as semanas.
 - [Calendário para subscrever (.ics)](https://eventos.weatherlightgames.pt/calendario.ics)
 - [Primeira vez num evento](https://eventos.weatherlightgames.pt/primeira-vez/): check-in, aplicações por jogo, o que levar.
 - [English page for visitors](https://eventos.weatherlightgames.pt/en/): weekly events, how to join, opening hours.
@@ -27,7 +27,7 @@
 - [Nexus Night — Riftbound: League of Legends TCG](https://eventos.weatherlightgames.pt/riftbound/nexus-night/): todas as sextas às 20:00, 6,50 €
 - [Tamer Party — Digimon Card Game](https://eventos.weatherlightgames.pt/digimon/tamer-party/): todas as sextas às 20:00, 5,50 €
 - [Pilot Lounge — Gundam Card Game](https://eventos.weatherlightgames.pt/gundam/pilot-lounge/): todas as sextas às 21:00, 5,50 €
-- [Night City Brawl — Cyberpunk TCG](https://eventos.weatherlightgames.pt/cyberpunk/night-city-brawl/): todos os sábados às 15:00, 6,50 €
+- [Night City Brawl — Cyberpunk TCG](https://eventos.weatherlightgames.pt/cyberpunk/night-city-brawl/): todos os sábados às 15:00, 5,50 €
 - [Pirate Party — One Piece Card Game](https://eventos.weatherlightgames.pt/one-piece/pirate-party/): todos os sábados às 15:00, 5,50 € (em pausa de momento)
 - [Pilot Party — Gundam Card Game](https://eventos.weatherlightgames.pt/gundam/pilot-party/): todos os sábados às 18:00, 5,50 €
 - [Weekly League — Pokémon TCG](https://eventos.weatherlightgames.pt/pokemon/weekly-league/): todos os domingos às 15:00, 6,50 €
@@ -35,8 +35,8 @@
 - [Duelist Party — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-party/): todos os domingos às 15:00, 5,00 €
 
 ## Próximos eventos especiais
-- [BT27 Ignition of X Release Event — Digimon Card Game](https://eventos.weatherlightgames.pt/digimon/bt27-ignition-of-x-release-event/): sexta-feira, 4 de dezembro às 19:00, 30,00 €
-- [Liveplay Os Reinos do Açúcar — TTRPG Liveplay](https://eventos.weatherlightgames.pt/ttrpg/liveplay-os-reinos-do-acucar/): sábado, 5 de dezembro às 16:00, 5,00 €
+- [Store Treasure Cup — One Piece Card Game](https://eventos.weatherlightgames.pt/one-piece/store-treasure-cup/): sábado, 12 de dezembro às 15:00, 15,00 €
+- [Daggerheart Learn-to-Play — TTRPG](https://eventos.weatherlightgames.pt/ttrpg/daggerheart-learn-to-play/): domingo, 13 de dezembro às 15:00, Gratuito
 
 ## Como participar
 - Inscrição na aplicação oficial de cada jogo (conta obrigatória): Bandai TCG+ (One Piece, Digimon, Gundam Card Game), Melee (Cyberpunk TCG), Riftbound Gaming Network (Riftbound), Neuron com KONAMI ID (Yu-Gi-Oh!), Magic: The Gathering Companion com conta Wizards (Magic), Player ID da Pokémon (Pokémon TCG).

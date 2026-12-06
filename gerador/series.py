@@ -329,7 +329,7 @@ def novidades_html(q, titulo=None, maximo=8, lingua="pt", variado=False):
 
 # Termos de cada jogo para a caixa de produtos nas páginas dos jogos
 NOV_JOGO = {"magic": "Magic", "poke": "Pok[eé]mon (TCG|Trading|Card|Booster|Elite|ETB|Scarlet|Mega)", "op": "One Piece Card Game", "ygo": "Yu-?Gi-?Oh",
-            "rift": "Riftbound", "digi": "Digimon", "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "cyber": "Cyberpunk", "ttrpg": "TTRPG Liveplay"}
+            "rift": "Riftbound", "digi": "Digimon", "gundam": "Gundam Card Game", "assemble": "Gundam Assemble", "cyber": "Cyberpunk", "ttrpg": "TTRPG"}
 
 
 def gerar_jogos(SER,DET,S,style,fonts,css2):
