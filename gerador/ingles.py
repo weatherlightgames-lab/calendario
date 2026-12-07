@@ -88,6 +88,10 @@ def pagina(SER, FUT):
            ".faixa img{display:block;width:100%;height:100%;object-fit:cover}"
            "header.cf{position:relative;z-index:2;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 120px),transparent)}"
            "header.cf::after{display:none}header.cf .wrap{padding-bottom:8.5rem}"
+           ".galeria-loja{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:.6rem;margin-top:.8rem}"
+           ".galeria-loja img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block;aspect-ratio:16/9}"
+           ".galeria-loja .alta{grid-row:span 2}.galeria-loja .alta img{aspect-ratio:auto}.galeria-loja .larga{grid-column:span 2}"
+           "@media(max-width:700px){.galeria-loja{grid-template-columns:1fr 1fr}.galeria-loja .alta{grid-row:auto}.galeria-loja .alta img{aspect-ratio:9/16}}"
            ".faq dt{font-weight:500;margin-top:1rem}.faq dt:first-of-type{margin-top:.4rem}.faq dd{margin:.25rem 0 0;color:var(--muted)}"
            "@media (max-width:560px){.evl li{grid-template-columns:48px minmax(0,1fr) auto;align-items:start}.evl img,.evl i{grid-row:1/3}"
            ".evl li span:nth-of-type(1){grid-column:2/-1}.evl li span:nth-of-type(2){grid-column:2}.evl li span:nth-of-type(3){grid-column:3;grid-row:2}.apps li{grid-template-columns:1fr}}")
@@ -135,6 +139,9 @@ def pagina(SER, FUT):
     <section class="box faq"><h2>Frequently asked questions</h2><dl>{''.join(f'<dt>{q}</dt><dd>{a}</dd>' for q, a in faq)}</dl></section>
     <section class="box"><h2>Visit us</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HOURS)}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal · <a href="{MAPS}">Open in Maps</a> · +351 266 735 119 · <a href="https://www.weatherlightgames.pt/">Online store</a> (in Portuguese)</p></section>
+    <section class="box"><h2>Inside the store</h2>
+      <p class="m">More than a dozen card games, anime figures, model kits and accessories, plus tables to play on every week. This is what's waiting for you in Évora.</p>
+      <div class="galeria-loja"><a class="alta" href="/img/loja/5.webp"><img src="/img/loja/5.webp" alt="Shelves of Pokémon booster packs, displays and plushies" width="787" height="1400" loading="lazy" decoding="async"></a><a class="larga" href="/img/loja/1.webp"><img src="/img/loja/1.webp" alt="Play tables and shelves of trading card games, figures and plushies at Weatherlight, Évora" width="1400" height="788" loading="lazy" decoding="async"></a><a class="alta" href="/img/loja/6.webp"><img src="/img/loja/6.webp" alt="Shelf of sealed products from several card games" width="787" height="1400" loading="lazy" decoding="async"></a><a class="larga" href="/img/loja/2.webp"><img src="/img/loja/2.webp" alt="Accessories aisle with sleeves, deck boxes and playmats next to booster displays" width="1400" height="788" loading="lazy" decoding="async"></a><a class="larga" href="/img/loja/3.webp"><img src="/img/loja/3.webp" alt="Ultimate Guard accessories stand and trading card game shelves near the entrance" width="1400" height="788" loading="lazy" decoding="async"></a><a class="larga" href="/img/loja/4.webp"><img src="/img/loja/4.webp" alt="Wall of playmats, binders and card accessories" width="1400" height="788" loading="lazy" decoding="async"></a></div></section>
   </div>
 </main>
 <footer><div class="wrap"><p class="close">See you at the table! Join our community on <a href="{DISCORD}">Discord</a> or follow us on <a href="https://www.instagram.com/weatherlightgames/">Instagram</a>.</p></div></footer>
