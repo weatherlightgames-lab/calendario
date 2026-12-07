@@ -22,9 +22,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-pokemon-weekly-league@eventos.weatherlightgames.pt
-DTSTAMP:20261206T165754Z
-DTSTART;TZID=Europe/Lisbon:20261206T150000
-DTEND;TZID=Europe/Lisbon:20261206T180000
+DTSTAMP:20261207T234816Z
+DTSTART;TZID=Europe/Lisbon:20261213T150000
+DTEND;TZID=Europe/Lisbon:20261213T180000
 RRULE:FREQ=WEEKLY;BYDAY=SU
 SUMMARY:Weekly League · Pokémon TCG (Weatherlight)
 DESCRIPTION:Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em https://eventos.weatherlightgames.pt/\nDetalhes: https://eventos.weatherlightgames.pt/pokemon/weekly-league/

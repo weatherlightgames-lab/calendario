@@ -134,7 +134,7 @@ def especiais(DET, FUT, inscricao):
 </header>
 <main>
   <div class="wrap">
-    {f'<p class="passou">Este evento já aconteceu.'+(f' O próximo {html.escape(f["_prox"]["tipo"])} é {("no " if data_longa(f["_prox"]["iso"]).startswith(("Sábado","Domingo")) else "na ")+data_longa(f["_prox"]["iso"]).lower()}: <a href="{f["_prox"]["url"]}">{html.escape(f["_prox"]["evento"])}</a>.' if f.get('_prox') else f' Vê os <a href="/{pasta}/">próximos eventos de {html.escape(f["nome_jogo"])}</a>.')+(f' <a href="{f["_recap"]}">Vê as fotos dessa semana no Instagram ↗</a>' if f.get('_recap') else '')+' · <a href="/arquivo/">Arquivo de eventos</a></p>' if passou else ''}
+    {f'<p class="passou">Este evento já aconteceu.'+(f' O próximo {html.escape(f["_prox"]["tipo"])} é {("no " if data_longa(f["_prox"]["iso"]).startswith(("Sábado","Domingo")) else "na ")+data_longa(f["_prox"]["iso"]).lower()}: <a href="{f["_prox"]["url"]}">{html.escape(f["_prox"]["evento"])}</a>.' if f.get('_prox') else f' Vê os <a href="/{pasta}/">próximos eventos de {html.escape(f["nome_jogo"])}</a>.')+(f' <a href="{f["_recap"]}">{"Vê as fotos do evento" if f.get("recap") else "Vê as fotos dessa semana"} no Instagram ↗</a>' if f.get('_recap') else '')+' · <a href="/arquivo/">Arquivo de eventos</a></p>' if passou else ''}
     <ul class="facts">
       <li><small>Quando</small><strong>{quando}</strong></li>
       <li><small>Preço</small><strong>{pr}</strong></li>
@@ -509,6 +509,8 @@ def gerar(tpl, SER, DET, S, FUT, FEED, ld, inscricao, serie_de=lambda e: None, m
     for e in ESP:
         x = dt.date.fromisoformat(e['iso']); seg = (x - dt.timedelta(x.weekday())).isoformat()
         if seg in RECAP: e.setdefault('_recap', RECAP[seg])
+    for e in ESP:
+        if e.get('recap'): e['_recap'] = e['recap']  # recap próprio do evento (ex.: Liveplay) tem prioridade
     for e in ESP:
         if e['iso'] < hoje:
             nx = [f for f in ESP if f['iso'] >= hoje and f['jogo'] == e['jogo'] and tipo(f) == tipo(e)]
