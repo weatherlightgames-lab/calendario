@@ -118,7 +118,7 @@ def pagina(SER, FUT):
     <span class="crumbs"><a href="/">Calendário Weatherlight</a> › English</span>
     <h1>Game store in <em>Évora</em>, Portugal</h1>
     <p class="sub">Trading cards, anime figures, Gunpla and collectibles, plus weekly tournaments, at Weatherlight</p>
-    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://anime.weatherlightgames.pt/en/">🌸 Anime figures</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
+    <div class="info"><span>Rua Frei José Maria Évora, Nº2, 7005-495 Évora</span><a href="tel:+351266735119">📞 +351 266 735 119</a><a href="{MAPS}">📍 Map</a><a href="https://novidades.weatherlightgames.pt/en/">🆕 New arrivals</a><a href="https://anime.weatherlightgames.pt/en/">🌸 Anime figures</a><a href="https://www.weatherlightgames.pt/">Online store</a><a href="https://www.instagram.com/weatherlightgames/">Instagram</a><a href="{DISCORD}">Discord</a><a href="/en/new-in-evora/">👋 New in Évora?</a><a href="/">📅 Weekly calendar</a><a href="/" hreflang="pt" lang="pt">🇵🇹 Português</a></div>
   </div>
 </header>
 <div class="faixa"><img src="/img/fachada.webp" alt="The front of the Weatherlight Games shop on Rua Frei José Maria Évora, Évora" style="object-position:50% 75%" fetchpriority="high"></div>

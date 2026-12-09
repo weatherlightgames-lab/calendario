@@ -233,6 +233,7 @@ def primeira_vez(SER):
       <p class="m" style="margin-top:.7rem">Ainda não tens baralho? Temos decks pré-construídos prontos para começares: {f'<a href="{STARTER_URL}">pergunta-nos na loja</a>' if STARTER_URL else 'pergunta-nos na loja'}.</p></section>
     <section class="box faq"><h2>Perguntas frequentes</h2><dl>{''.join(f'<dt>{html.escape(q)}</dt><dd>{html.escape(a)}</dd>' for q, a in perg)}</dl>
       <p class="m" style="margin-top:.9rem">Mais respostas na <a href="{CA}">Central de Ajuda</a>. Algum termo novo? Vê o <a href="{GL}">Glossário</a>.</p></section>
+    <p class="m small" style="margin:0 0 1rem">Chegaste há pouco a Évora? Vê a página <a href="/novo-em-evora/">Novo em Évora</a>.</p>
     <section class="sec"><h2>Escolhe o teu jogo</h2><div class="lgs">{''.join(f'<a class="lgcard c-{g}" href="/{PASTA[g]}/"><span><img src="/img/logos/{g}.webp" alt="{html.escape(n)}" width="{LOGO_DIM[g][0]}" height="{LOGO_DIM[g][1]}" loading="lazy"></span><em>Ver eventos →</em></a>' for g, n in jogos_l)}</div></section>
   </div>
 </main>
@@ -275,7 +276,7 @@ def llms(SER, FUT, S):
          "- Email: weatherlightgames@gmail.com", "- Horário: " + "; ".join(f"{d}: {h}" for d, h in HORARIO), "- Loja online: https://www.weatherlightgames.pt/", f"- Mapa: {MAPS}",
          "- Instagram: https://www.instagram.com/weatherlightgames/", f"- Discord (comunidade): {DISCORD}", "",
          "## Calendário", f"- [Calendário da semana]({BASE}/): {S['semana']}, atualizado todas as semanas.",
-         f"- [Calendário para subscrever (.ics)]({BASE}/calendario.ics)", f"- [Primeira vez num evento]({BASE}/primeira-vez/): check-in, aplicações por jogo, o que levar.", f"- [English page for visitors]({BASE}/en/): weekly events, how to join, opening hours.", "- [Novidades Weatherlight](https://novidades.weatherlightgames.pt/): produtos que acabaram de chegar à loja (TCG, figuras de anime, blind boxes, Gunpla, peluches), atualizado de hora a hora.", "",
+         f"- [Calendário para subscrever (.ics)]({BASE}/calendario.ics)", f"- [Primeira vez num evento]({BASE}/primeira-vez/): check-in, aplicações por jogo, o que levar.", f"- [Novo em Évora?]({BASE}/novo-em-evora/): para quem chegou há pouco à cidade (estudantes, Erasmus, quem veio trabalhar) e quer conhecer pessoas: eventos regulares de jogos por dia, horários e preços. Em inglês: [New in Évora?]({BASE}/en/new-in-evora/).", f"- [English page for visitors]({BASE}/en/): weekly events, how to join, opening hours.", "- [Novidades Weatherlight](https://novidades.weatherlightgames.pt/): produtos que acabaram de chegar à loja (TCG, figuras de anime, blind boxes, Gunpla, peluches), atualizado de hora a hora.", "",
          "## Eventos regulares (todas as semanas; em feriados e férias confirmar no calendário)"]
     for s in sorted(SER, key=lambda s: (list(PL).index(s['dia']), s['hora'])):
         L.append(f"- [{s['titulo']} — {s['nome_jogo']}]({BASE}/{s['slug']}/): {PL[s['dia']].lower()} às {s['hora']}, {preco_txt(float(s['preco']))}" + (" (em pausa de momento)" if s.get('pausa') else ""))
@@ -519,6 +520,7 @@ def gerar(tpl, SER, DET, S, FUT, FEED, ld, inscricao, serie_de=lambda e: None, m
     u, passados = arquivo(semanas, ESP, RECAP); urls.append(u)
     ja_fizemos(passados)
     urls += primeira_vez(SER)
+    import novo; urls += novo.gerar(SER)
     import ingles; urls += ingles.pagina(SER, FUT)
     feeds(FEED); llms(SER, FUT, S)
     # páginas antigas que mudaram de endereço (redirects.json: {"antigo": "novo"})

@@ -16,6 +16,7 @@
 - [Calendário da semana](https://eventos.weatherlightgames.pt/): Semana de 9 a 13 de dezembro, atualizado todas as semanas.
 - [Calendário para subscrever (.ics)](https://eventos.weatherlightgames.pt/calendario.ics)
 - [Primeira vez num evento](https://eventos.weatherlightgames.pt/primeira-vez/): check-in, aplicações por jogo, o que levar.
+- [Novo em Évora?](https://eventos.weatherlightgames.pt/novo-em-evora/): para quem chegou há pouco à cidade (estudantes, Erasmus, quem veio trabalhar) e quer conhecer pessoas: eventos regulares de jogos por dia, horários e preços. Em inglês: [New in Évora?](https://eventos.weatherlightgames.pt/en/new-in-evora/).
 - [English page for visitors](https://eventos.weatherlightgames.pt/en/): weekly events, how to join, opening hours.
 - [Novidades Weatherlight](https://novidades.weatherlightgames.pt/): produtos que acabaram de chegar à loja (TCG, figuras de anime, blind boxes, Gunpla, peluches), atualizado de hora a hora.
 
