@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-09-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261208T001159Z
+DTSTAMP:20261210T123324Z
 DTSTART:20261209T203000Z
 DTEND:20261209T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
@@ -20,7 +20,7 @@ URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-op-store-treasure-cup@eventos.weatherlightgames.pt
-DTSTAMP:20261208T001159Z
+DTSTAMP:20261210T123324Z
 DTSTART:20261212T150000Z
 DTEND:20261212T180000Z
 SUMMARY:Store Treasure Cup · One Piece Card Game (Weatherlight)
