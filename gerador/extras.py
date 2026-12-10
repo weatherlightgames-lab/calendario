@@ -120,10 +120,10 @@ def especiais(DET, FUT, inscricao):
             {"@type": "ListItem", "position": 1, "name": "Calendário Weatherlight", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": f"Eventos de {f['nome_jogo']}", "item": f"{BASE}/{pasta}/"},
             {"@type": "ListItem", "position": 3, "name": f['evento'], "item": url}]}
-        desc = f"{f['evento']} de {f['nome_jogo']} na Weatherlight, em Évora (Alentejo): {quando}. {pr}." + (f" Formato: {fmt}." if fmt else "")
+        desc = f"{f['evento']} de {series.mtg(f['nome_jogo'])} na Weatherlight, em Évora (Alentejo): {quando}. {pr}." + (f" Formato: {fmt}." if fmt else "")
         img = f'<img src="/img/{f["arte"]}-g.jpg" alt="" width="180" height="240">' if f.get('arte') else ''
         loja = MARCAS.get(f['nome_jogo'])
-        page = cabeca(f"{f['evento']} · {f['nome_jogo']} em Évora | Weatherlight", desc, url, [ev_ld, faq, bc], css) + f"""
+        page = cabeca(f"{f['evento']} · {series.mtg(f['nome_jogo']).replace('Magic: The Gathering (MTG)', 'Magic (MTG)')} em Évora | Weatherlight", desc, url, [ev_ld, faq, bc], css) + f"""
 <body>
 <header>
   <div class="wrap">
@@ -271,7 +271,7 @@ def llms(SER, FUT, S):
     hoje = dt.date.today().isoformat()
     L = ["# Weatherlight Games & Collectibles — eventos em Évora, Alentejo", "",
          "> Weatherlight é uma loja de jogos (Local Game Store) em Évora, no Alentejo (Portugal), com Trading Card Games, TTRPGs, Model Kits e colecionáveis. "
-         "Organiza eventos semanais e especiais de Magic: The Gathering, Pokémon TCG, One Piece Card Game, Yu-Gi-Oh!, Riftbound, Digimon, Gundam Card Game, Gundam Assemble e Cyberpunk TCG.", "",
+         "Organiza eventos semanais e especiais de Magic: The Gathering (MTG), Pokémon TCG, One Piece Card Game, Yu-Gi-Oh!, Riftbound, Digimon, Gundam Card Game, Gundam Assemble e Cyberpunk TCG.", "",
          "## Loja", "- Morada: Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal", "- Telefone: +351 266 735 119",
          "- Email: weatherlightgames@gmail.com", "- Horário: " + "; ".join(f"{d}: {h}" for d, h in HORARIO), "- Loja online: https://www.weatherlightgames.pt/", f"- Mapa: {MAPS}",
          "- Instagram: https://www.instagram.com/weatherlightgames/", f"- Discord (comunidade): {DISCORD}", "",

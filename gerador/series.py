@@ -25,6 +25,11 @@ DIA_NOME=["Segunda-feira","Terça-feira","Quarta-feira","Quinta-feira","Sexta-fe
 MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
 
 # Pergunta "Como me posso inscrever?" por jogo (confirmado pela equipa a 24/10/2026: contas obrigatórias; pagamento no check-in ao balcão)
+
+def mtg(nome):
+    """Magic aparece também como MTG (é assim que muita gente pesquisa)."""
+    return "Magic: The Gathering (MTG)" if nome == "Magic: The Gathering" else nome
+
 def _app(nome,url,app=True): return (f'Inscreves-te na <a href="{url}">{nome}</a>: precisas de ter '+('a app e uma conta, que são obrigatórias' if app else 'uma conta, que é obrigatória')+' para participar. '
                             'É lá também que acompanhas as rondas e os resultados.')
 APPS={
@@ -168,11 +173,11 @@ def gerar(tpl, SER, DET, S):
         desc=f"{s['titulo']} de {s['nome_jogo']} em Évora: {PL[s['dia']].lower()} às {s['hora']} na Weatherlight. {pr}."+(f" Formato: {fmt}." if fmt else "")
         DIAS_CURTO={"Monday":"Segundas","Tuesday":"Terças","Wednesday":"Quartas","Thursday":"Quintas","Friday":"Sextas","Saturday":"Sábados","Sunday":"Domingos"}
         h=s['hora'].replace(':00','h') if s['hora'].endswith(':00') else s['hora'].replace(':','h')
-        jg={"Magic: The Gathering":"Magic","Riftbound: League of Legends TCG":"Riftbound"}.get(s['nome_jogo'],s['nome_jogo'])
+        jg={"Magic: The Gathering":"Magic (MTG)","Riftbound: League of Legends TCG":"Riftbound"}.get(s['nome_jogo'],s['nome_jogo'])
         titulo_g=(f"{s['titulo']} de {jg} em Évora · "+("Em pausa" if s.get('pausa') else f"{DIAS_CURTO[s['dia']]} às {h} · {pr}"))
-        desc_g=((f"{s['titulo']} de {s['nome_jogo']} na Weatherlight, em Évora (Alentejo), está em pausa" if s.get('pausa') else f"Joga {s['titulo']} de {s['nome_jogo']} na Weatherlight, em Évora (Alentejo): {PL[s['dia']].lower()} às {s['hora']}, {pr.lower() if pr=='Gratuito' else pr}")
+        desc_g=((f"{s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo), está em pausa" if s.get('pausa') else f"Joga {s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo): {PL[s['dia']].lower()} às {s['hora']}, {pr.lower() if pr=='Gratuito' else pr}")
                 +"."+(f" Formato: {fmt}." if fmt else "")+" Vê as próximas datas, os prémios e como te inscreves.")
-        ld={"@context":"https://schema.org","@type":"EventSeries","name":f"{s['titulo']} - {s['nome_jogo']} em Évora","description":desc,
+        ld={"@context":"https://schema.org","@type":"EventSeries","name":f"{s['titulo']} - {mtg(s['nome_jogo'])} em Évora","description":desc,
             "url":f"{BASE}/{s['slug']}/","location":ADDR,"organizer":ORG,
             "eventSchedule":{"@type":"Schedule","repeatFrequency":"P1W","byDay":f"https://schema.org/{s['dia']}","startTime":s['hora'],"scheduleTimezone":"Europe/Lisbon"},
             **({"image":f"{BASE}/img/{s['arte']}-g.jpg"} if s.get('arte') else {}), **({"subEvent":sub} if sub else {})}
@@ -372,7 +377,7 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
             outros+=(f'<details class="card ot"><summary><strong>{html.escape(limpar(k))}</strong><span>{html.escape(info)}</span><em>Ver detalhes</em></summary>'
                      f'<p class="pre">{html.escape(t2)}</p>'+(f'<p class="m fx">{fmt_mtg(formato(t2))[1]}</p>' if g=='magic' and fmt_mtg(formato(t2)) else '')+'</details>')
         marca=MARCAS.get(nome)
-        desc=(f"Eventos e torneios de {nome} em Évora, no Alentejo, na Weatherlight"+(": "+", ".join(f"{s['titulo']} ({PL[s['dia']].lower()} às {s['hora']})" for s in regs) if regs else "")
+        desc=(f"Eventos e torneios de {mtg(nome)} em Évora, no Alentejo, na Weatherlight"+(": "+", ".join(f"{s['titulo']} ({PL[s['dia']].lower()} às {s['hora']})" for s in regs) if regs else "")
               +". Não percas os próximos eventos especiais, como Prereleases e torneios.")
         bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"Calendário Weatherlight","item":BASE+"/"},
@@ -383,7 +388,7 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eventos e torneios de {html.escape(nome)} em Évora | Weatherlight</title>
+<title>Eventos e torneios de {html.escape(mtg(nome))} em Évora | Weatherlight</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{BASE}/{pasta}/">
 {fonts}

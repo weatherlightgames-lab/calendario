@@ -55,7 +55,7 @@ def pagina(SER, FUT):
     for s in SER:
         if s['jogo'] not in [j for j, _ in jogos]: jogos.append((s['jogo'], s['nome_jogo']))
     apps = ''.join(f'<li><span>{html.escape(n)}</span><span>{html.escape(NEEDS[g])}</span></li>' for g, n in jogos if g in NEEDS)
-    desc = ("Game store in Évora, Portugal: Pokémon, Magic, One Piece and other trading cards (mostly English editions), anime figures, Gunpla and collectibles. Weekly Magic: The Gathering, Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, "
+    desc = ("Game store in Évora, Portugal: Pokémon, Magic, One Piece and other trading cards (mostly English editions), anime figures, Gunpla and collectibles. Weekly Magic: The Gathering (MTG), Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, "
             "Digimon and Gundam tournaments, open to visitors. Schedule, prices and how to join.")
     faq = [
         ("What can I buy at Weatherlight?",
