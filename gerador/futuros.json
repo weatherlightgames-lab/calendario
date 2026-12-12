@@ -797,5 +797,27 @@
   ],
   "logo": "daggerheart",
   "tipo": "Learn-to-Play"
+ },
+ {
+  "iso": "2026-12-20",
+  "hora": "10:30",
+  "jogo": "rift",
+  "nome_jogo": "Riftbound: League of Legends TCG",
+  "evento": "Summoner's Skirmish Dezembro",
+  "preco": 13,
+  "modelo": "Summoner's Skirmish",
+  "arte": "skirmish-dezembro",
+  "story": "skirmish-dezembro",
+  "recorte": [
+   0.62,
+   0.6,
+   1.0
+  ],
+  "texto": "Champions! 🙌\n\nNão podíamos fechar o ano sem um belo Summoner's Skirmish! 🎉\n\nJunta-te a nós e à nossa comunidade para celebrar um grande ano de Riftbound! ✨\n\nTemos muitos boosters para oferecer e prémios exclusivos para o vencedor e runner-up! 🏆\n\nCheck-in: 10:00h - 10:30h\n\nFormato: Standard Constructed (Suíço + Top Cut)\n\nPreço: 13.00€\n\nPrémios:\n1º 1 Vex, Apathetic + 1 Champion Playmat + 1 Ahri (Champion) + Regional Bye;\n2º 1 Vex, Apathetic;\nTop X: 1 Booster por jogador + 1 Ahri Top 8 Promo.\n\nE AINDA!\n- 1 Booster de participação;\n- 1 Nexus Pack de participação;\n- 1 Lulu, Whimsical Promo de participação.\n\nJunta-te à comunidade deste fantástico jogo! 🤩",
+  "inscricao": "https://playriftbound.com/events/117111749096962281",
+  "tipo": "Summoner's Skirmish",
+  "substitui": [
+   "Nexus Afternoon"
+  ]
  }
 ]

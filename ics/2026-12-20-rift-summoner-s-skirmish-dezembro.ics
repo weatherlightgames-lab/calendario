@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weatherlight//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-rift-summoner-s-skirmish-dezembro@eventos.weatherlightgames.pt
+DTSTAMP:20261212T120859Z
+DTSTART:20261220T103000Z
+DTEND:20261220T133000Z
+SUMMARY:Summoner's Skirmish Dezembro · Riftbound: League of Legends TCG (Weatherlight)
+DESCRIPTION:Inscrição: https://playriftbound.com/events/117111749096962281\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/summoner-s-skirmish-dezembro/
+LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
+URL:https://eventos.weatherlightgames.pt/riftbound/summoner-s-skirmish-dezembro/
+END:VEVENT
+END:VCALENDAR
