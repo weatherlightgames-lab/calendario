@@ -91,39 +91,6 @@
    "fuso": "+00:00",
    "eventos": [
     {
-     "hora": "20:00",
-     "jogo": "rift",
-     "nome_jogo": "Riftbound: League of Legends TCG",
-     "evento": "Nexus Night",
-     "preco": 6.5,
-     "esgotado": false,
-     "arte": "nexus-night",
-     "story": "s09-05",
-     "recorte": [
-      0.5,
-      0.45,
-      0.95
-     ],
-     "modelo": "Nexus Night (Semanal)",
-     "inscricao": "https://playriftbound.com/events/117739135449689322"
-    },
-    {
-     "hora": "20:00",
-     "jogo": "digi",
-     "nome_jogo": "Digimon Card Game",
-     "evento": "Tamer Party",
-     "preco": 5.5,
-     "esgotado": false,
-     "arte": "tamer",
-     "story": "s09-06",
-     "recorte": [
-      0.5,
-      0.45,
-      0.95
-     ],
-     "inscricao": "https://www.bandai-tcg-plus.com/event/8685223"
-    },
-    {
      "hora": "21:00",
      "jogo": "gundam",
      "nome_jogo": "Gundam Card Game",
@@ -197,6 +164,39 @@
       0.48,
       0.98
      ]
+    },
+    {
+     "hora": "15:00",
+     "jogo": "rift",
+     "nome_jogo": "Riftbound: League of Legends TCG",
+     "evento": "Nexus Night",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "nexus-night",
+     "story": "s09-05",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "modelo": "Nexus Night (Semanal)",
+     "inscricao": "https://playriftbound.com/events/117739135449689322"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "digi",
+     "nome_jogo": "Digimon Card Game",
+     "evento": "Tamer Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "tamer",
+     "story": "s09-06",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685223"
     },
     {
      "hora": "18:00",

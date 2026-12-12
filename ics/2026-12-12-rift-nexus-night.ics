@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weatherlight//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-rift-nexus-night@eventos.weatherlightgames.pt
+DTSTAMP:20261212T083746Z
+DTSTART:20261212T150000Z
+DTEND:20261212T180000Z
+SUMMARY:Nexus Night · Riftbound: League of Legends TCG (Weatherlight)
+DESCRIPTION:Inscrição: https://playriftbound.com/events/117739135449689322\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-night/
+LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
+URL:https://eventos.weatherlightgames.pt/riftbound/nexus-night/
+END:VEVENT
+END:VCALENDAR
