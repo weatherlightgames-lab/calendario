@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weatherlight//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-ygo-holiday-charity-event@eventos.weatherlightgames.pt
+DTSTAMP:20261212T172447Z
+DTSTART:20261220T150000Z
+DTEND:20261220T180000Z
+SUMMARY:Holiday Charity Event · Yu-Gi-Oh! (Weatherlight)
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/
+LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
+URL:https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/
+END:VEVENT
+END:VCALENDAR

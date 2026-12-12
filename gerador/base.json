@@ -6,7 +6,8 @@
   "Prerelease (Magic)",
   "Store Championship (Magic)",
   "Liga Portuguesa de Pauper (LPP)",
-  "All Leylines' Eve (Booster Draft especial)"
+  "All Leylines' Eve (Booster Draft especial)",
+  "Christmas Pauper Night"
  ],
  "op": [
   "Pirate Party (Standard)",
@@ -18,34 +19,39 @@
   "One Piece Portuguese League",
   "Release Event (One Piece)",
   "Heroines Battle",
-  "Store Treasure Cup"
+  "Store Treasure Cup",
+  "Christmas Starter Deck Battle"
  ],
  "digi": [
   "Tamer Party",
   "Evolution Cup",
   "Prerelease (Digimon)",
   "Tamer Lounge",
-  "Release Event (Digimon)"
+  "Release Event (Digimon)",
+  "Christmas Evolution Cup"
  ],
  "ygo": [
   "Duelist Lounge",
   "Duelist Party",
   "Core Booster Premiere",
   "OTS Championship",
-  "Release Event (Yu-Gi-Oh!)"
+  "Release Event (Yu-Gi-Oh!)",
+  "Holiday Charity Event"
  ],
  "poke": [
   "Weekly League",
   "League Challenge",
   "League Cup",
   "Prerelease (Pokémon)",
-  "Pokéween"
+  "Pokéween",
+  "Christmas League Challenge"
  ],
  "rift": [
   "Nexus Night (Semanal)",
   "Nexus Afternoon (Fim de semana)",
   "Pre-Rift",
-  "Summoner's Skirmish"
+  "Summoner's Skirmish",
+  "Christmas Nexus Night"
  ],
  "cyber": [
   "Night City Brawl (Semanal)",

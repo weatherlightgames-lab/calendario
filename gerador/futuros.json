@@ -819,5 +819,101 @@
   "substitui": [
    "Nexus Afternoon"
   ]
+ },
+ {
+  "iso": "2026-12-18",
+  "hora": "20:00",
+  "jogo": "magic",
+  "nome_jogo": "Magic: The Gathering",
+  "evento": "Christmas Pauper Night",
+  "preco": 6.5,
+  "modelo": "Christmas Pauper Night",
+  "arte": "natal-magic",
+  "story": "natal-magic",
+  "recorte": [
+   0.27,
+   0.0,
+   0.85
+  ]
+ },
+ {
+  "iso": "2026-12-18",
+  "hora": "20:00",
+  "jogo": "rift",
+  "nome_jogo": "Riftbound: League of Legends TCG",
+  "evento": "Christmas Nexus Night",
+  "preco": 6.5,
+  "modelo": "Christmas Nexus Night",
+  "arte": "natal-rift",
+  "story": "natal-rift",
+  "recorte": [
+   0.42,
+   0.0,
+   1.0
+  ]
+ },
+ {
+  "iso": "2026-12-18",
+  "hora": "20:00",
+  "jogo": "digi",
+  "nome_jogo": "Digimon Card Game",
+  "evento": "Christmas Evolution Cup",
+  "preco": 5.5,
+  "modelo": "Christmas Evolution Cup",
+  "arte": "natal-digi",
+  "story": "natal-digi",
+  "recorte": [
+   0.6,
+   0.0,
+   1.0
+  ]
+ },
+ {
+  "iso": "2026-12-19",
+  "hora": "15:00",
+  "jogo": "op",
+  "nome_jogo": "One Piece Card Game",
+  "evento": "Christmas Starter Deck Battle",
+  "preco": 16,
+  "modelo": "Christmas Starter Deck Battle",
+  "arte": "natal-op",
+  "story": "natal-op",
+  "recorte": [
+   0.5,
+   0.18,
+   0.85
+  ]
+ },
+ {
+  "iso": "2026-12-20",
+  "hora": "15:00",
+  "jogo": "poke",
+  "nome_jogo": "Pokémon TCG",
+  "evento": "Christmas League Challenge",
+  "preco": 6.5,
+  "modelo": "Christmas League Challenge",
+  "arte": "natal-poke",
+  "story": "natal-poke",
+  "recorte": [
+   0.8,
+   0.15,
+   0.7
+  ]
+ },
+ {
+  "iso": "2026-12-20",
+  "hora": "15:00",
+  "jogo": "ygo",
+  "nome_jogo": "Yu-Gi-Oh!",
+  "evento": "Holiday Charity Event",
+  "preco": 5,
+  "modelo": "Holiday Charity Event",
+  "arte": "natal-ygo",
+  "story": "natal-ygo",
+  "recorte": [
+   0.5,
+   0.03,
+   0.49
+  ]
  }
 ]
