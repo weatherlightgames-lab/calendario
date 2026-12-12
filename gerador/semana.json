@@ -85,31 +85,6 @@
    ]
   },
   {
-   "dia": "Sexta-feira",
-   "data": "11 de dezembro",
-   "iso": "2026-12-11",
-   "fuso": "+00:00",
-   "eventos": [
-    {
-     "hora": "21:00",
-     "jogo": "gundam",
-     "nome_jogo": "Gundam Card Game",
-     "evento": "Pilot Lounge",
-     "preco": 5.5,
-     "esgotado": false,
-     "arte": "pilot-lounge",
-     "story": "s09-07",
-     "recorte": [
-      0.5,
-      0.45,
-      0.95
-     ],
-     "modelo": "Pilot Lounge (Semanal)",
-     "inscricao": "https://www.bandai-tcg-plus.com/event/8685439"
-    }
-   ]
-  },
-  {
    "dia": "Sábado",
    "data": "12 de dezembro",
    "iso": "2026-12-12",
