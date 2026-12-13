@@ -9,33 +9,23 @@ X-WR-CALDESC:Eventos da Weatherlight em Évora
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-09-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261212T172447Z
-DTSTART:20261209T203000Z
-DTEND:20261209T233000Z
+UID:2026-12-16-op-pirate-lounge@eventos.weatherlightgames.pt
+DTSTAMP:20261213T165014Z
+DTSTART:20261216T203000Z
+DTEND:20261216T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
-DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8685122\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-op-store-treasure-cup@eventos.weatherlightgames.pt
-DTSTAMP:20261212T172447Z
-DTSTART:20261212T150000Z
-DTEND:20261212T180000Z
-SUMMARY:Store Treasure Cup · One Piece Card Game (Weatherlight)
-DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8727682\nDetalhes: https://eventos.weatherlightgames.pt/one-piece/store-treasure-cup/
-LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
-URL:https://eventos.weatherlightgames.pt/one-piece/store-treasure-cup/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-op-christmas-starter-deck-battle@eventos.weatherlightgames.pt
-DTSTAMP:20261212T172447Z
+UID:2026-12-19-op-christmas-st37-st38-release-deck-battle@eventos.weatherlightgames.pt
+DTSTAMP:20261213T165014Z
 DTSTART:20261219T150000Z
 DTEND:20261219T180000Z
-SUMMARY:Christmas Starter Deck Battle · One Piece Card Game (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/christmas-starter-deck-battle/
+SUMMARY:Christmas ST37 + ST38 Release Deck Battle · One Piece Card Game (Weatherlight)
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/one-piece/christmas-st37-st38-release-deck-battle/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
-URL:https://eventos.weatherlightgames.pt/one-piece/christmas-starter-deck-battle/
+URL:https://eventos.weatherlightgames.pt/one-piece/christmas-st37-st38-release-deck-battle/
 END:VEVENT
 END:VCALENDAR

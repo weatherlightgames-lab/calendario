@@ -807,11 +807,11 @@
   "preco": 13,
   "modelo": "Summoner's Skirmish",
   "arte": "skirmish-dezembro",
-  "story": "skirmish-dezembro",
+  "story": "s16-11",
   "recorte": [
    0.62,
-   0.6,
-   1.0
+   0.44,
+   0.94
   ],
   "texto": "Champions! 🙌\n\nNão podíamos fechar o ano sem um belo Summoner's Skirmish! 🎉\n\nJunta-te a nós e à nossa comunidade para celebrar um grande ano de Riftbound! ✨\n\nTemos muitos boosters para oferecer e prémios exclusivos para o vencedor e runner-up! 🏆\n\nCheck-in: 10:00h - 10:30h\n\nFormato: Standard Constructed (Suíço + Top Cut)\n\nPreço: 13.00€\n\nPrémios:\n1º 1 Vex, Apathetic + 1 Champion Playmat + 1 Ahri (Champion) + Regional Bye;\n2º 1 Vex, Apathetic;\nTop X: 1 Booster por jogador + 1 Ahri Top 8 Promo.\n\nE AINDA!\n- 1 Booster de participação;\n- 1 Nexus Pack de participação;\n- 1 Lulu, Whimsical Promo de participação.\n\nJunta-te à comunidade deste fantástico jogo! 🤩",
   "inscricao": "https://playriftbound.com/events/117111749096962281",
@@ -829,11 +829,11 @@
   "preco": 6.5,
   "modelo": "Christmas Pauper Night",
   "arte": "natal-magic",
-  "story": "natal-magic",
+  "story": "s16-05",
   "recorte": [
-   0.27,
-   0.0,
-   0.85
+   0.35,
+   0.45,
+   0.95
   ]
  },
  {
@@ -845,11 +845,11 @@
   "preco": 6.5,
   "modelo": "Christmas Nexus Night",
   "arte": "natal-rift",
-  "story": "natal-rift",
+  "story": "s16-06",
   "recorte": [
-   0.42,
-   0.0,
-   1.0
+   0.6,
+   0.45,
+   0.95
   ]
  },
  {
@@ -861,10 +861,10 @@
   "preco": 5.5,
   "modelo": "Christmas Evolution Cup",
   "arte": "natal-digi",
-  "story": "natal-digi",
+  "story": "s16-07",
   "recorte": [
-   0.6,
-   0.0,
+   0.7,
+   0.5,
    1.0
   ]
  },
@@ -873,15 +873,15 @@
   "hora": "15:00",
   "jogo": "op",
   "nome_jogo": "One Piece Card Game",
-  "evento": "Christmas Starter Deck Battle",
+  "evento": "Christmas ST37 + ST38 Release Deck Battle",
   "preco": 16,
-  "modelo": "Christmas Starter Deck Battle",
+  "modelo": "Christmas ST37 + ST38 Release Deck Battle",
   "arte": "natal-op",
-  "story": "natal-op",
+  "story": "s16-08",
   "recorte": [
-   0.5,
-   0.18,
-   0.85
+   0.4,
+   0.45,
+   0.95
   ]
  },
  {
@@ -893,11 +893,11 @@
   "preco": 6.5,
   "modelo": "Christmas League Challenge",
   "arte": "natal-poke",
-  "story": "natal-poke",
+  "story": "s16-12",
   "recorte": [
-   0.8,
-   0.15,
-   0.7
+   0.75,
+   0.46,
+   0.96
   ]
  },
  {
@@ -909,11 +909,11 @@
   "preco": 5,
   "modelo": "Holiday Charity Event",
   "arte": "natal-ygo",
-  "story": "natal-ygo",
+  "story": "s16-13",
   "recorte": [
-   0.5,
-   0.03,
-   0.49
+   0.55,
+   0.47,
+   0.97
   ]
  }
 ]
