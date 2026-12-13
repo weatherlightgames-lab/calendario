@@ -5,7 +5,18 @@
   "De Riftbound a Magic, com Digimon, One Piece, Pokémon, Yu-Gi-Oh, Cyberpunk e Gundam a juntarem-se à festa, há espaço para todos os teus hobbies favoritos! 🙌"
  ],
  "destaques": [
-  "O fim-de-semana de Eventos Solidários está aí - de sexta a domingo, contribui connosco para a Associação Pão e Paz! 🎄",
+  {
+   "texto": "O fim-de-semana de Eventos Solidários está aí - de sexta a domingo, contribui connosco para a Associação Pão e Paz! 🎄",
+   "eventos": [
+    "Christmas Pauper Night",
+    "Christmas Nexus Night",
+    "Christmas Evolution Cup",
+    "Christmas ST37 + ST38 Release Deck Battle",
+    "Christmas League Challenge",
+    "Holiday Charity Event"
+   ],
+   "arte": "natal-op"
+  },
   "Domingo de manhã há Summoner's Skirmish de Dezembro! ⚔️"
  ],
  "intro_modo": "curta",

@@ -229,8 +229,10 @@ def refs(x):
 def destaque(x):
     txt=x['texto'] if isinstance(x,dict) else x; R=refs(x)
     isos=sorted({d['iso'] for d,_ in R}); gs=list(dict.fromkeys(e['jogo'] for _,e in R)); arts=list(dict.fromkeys(e['arte'] for _,e in R if e.get('arte')))[:2]
+    if isinstance(x,dict) and x.get('arte'):   # imagem escolhida pela equipa para o destaque (a cor segue o jogo dessa imagem)
+        arts=[x['arte']]; gs=sorted(gs,key=lambda g: not any(e['arte']==x['arte'] and e['jogo']==g for _,e in R))
     def rot(i): y,m,dd=map(int,i.split('-')); return f"{DSEM[date(y,m,dd).weekday()]} {dd:02d}/{m:02d}"
-    quando=' e '.join(rot(i) for i in isos)
+    quando=f'{rot(isos[0])} a {rot(isos[-1])}' if len(isos)>2 else ' e '.join(rot(i) for i in isos)
     img=''.join(f'<img src="/img/{a}-v.jpg" alt="" width="90" height="120" loading="lazy">' for a in arts)
     return (f'<li class="hl{" c-"+gs[0] if gs else ""}{" duas" if len(arts)>1 else ""}"'+(f' data-isos="{" ".join(isos)}"' if isos else '')+'>'
             +(f'<span class="hl-art">{img}</span>' if img else '')+

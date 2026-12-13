@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-16-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261213T172450Z
+DTSTAMP:20261213T173222Z
 DTSTART:20261216T203000Z
 DTEND:20261216T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
@@ -20,7 +20,7 @@ URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-op-christmas-st37-st38-release-deck-battle@eventos.weatherlightgames.pt
-DTSTAMP:20261213T172450Z
+DTSTAMP:20261213T173222Z
 DTSTART:20261219T150000Z
 DTEND:20261219T180000Z
 SUMMARY:Christmas ST37 + ST38 Release Deck Battle · One Piece Card Game (Weatherlight)
