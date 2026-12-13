@@ -10,31 +10,31 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-16-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261213T165014Z
+DTSTAMP:20261213T172450Z
 DTSTART:20261216T160000Z
 DTEND:20261216T190000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
+DESCRIPTION:Código Companion: 435NQV6\nDetalhes: https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-magic-modern@eventos.weatherlightgames.pt
-DTSTAMP:20261213T165014Z
+DTSTAMP:20261213T172450Z
 DTSTART:20261216T200000Z
 DTEND:20261216T230000Z
 SUMMARY:Modern · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/modern/
+DESCRIPTION:Código Companion: 86P43QE\nDetalhes: https://eventos.weatherlightgames.pt/magic/modern/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/modern/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-magic-christmas-pauper-night@eventos.weatherlightgames.pt
-DTSTAMP:20261213T165014Z
+DTSTAMP:20261213T172450Z
 DTSTART:20261218T200000Z
 DTEND:20261218T230000Z
 SUMMARY:Christmas Pauper Night · Magic: The Gathering (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/magic/christmas-pauper-night/
+DESCRIPTION:Código Companion: 23G2D73\nDetalhes: https://eventos.weatherlightgames.pt/magic/christmas-pauper-night/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/magic/christmas-pauper-night/
 END:VEVENT

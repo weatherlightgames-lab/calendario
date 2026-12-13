@@ -10,17 +10,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-18-rift-christmas-nexus-night@eventos.weatherlightgames.pt
-DTSTAMP:20261213T165014Z
+DTSTAMP:20261213T172450Z
 DTSTART:20261218T200000Z
 DTEND:20261218T230000Z
 SUMMARY:Christmas Nexus Night · Riftbound: League of Legends TCG (Weatherlight)
-DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/riftbound/christmas-nexus-night/
+DESCRIPTION:Inscrição: https://playriftbound.com/events/117780080460765906\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/christmas-nexus-night/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/riftbound/christmas-nexus-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-rift-summoner-s-skirmish-dezembro@eventos.weatherlightgames.pt
-DTSTAMP:20261213T165014Z
+DTSTAMP:20261213T172450Z
 DTSTART:20261220T103000Z
 DTEND:20261220T133000Z
 SUMMARY:Summoner's Skirmish Dezembro · Riftbound: League of Legends TCG (Weatherlight)

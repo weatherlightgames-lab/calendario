@@ -29,7 +29,8 @@
       0.5,
       0.5,
       1.0
-     ]
+     ],
+     "companion": "435NQV6"
     },
     {
      "hora": "20:00",
@@ -45,7 +46,8 @@
       0.5,
       1.0
      ],
-     "modelo": "Store Credit (Modern)"
+     "modelo": "Store Credit (Modern)",
+     "companion": "86P43QE"
     },
     {
      "hora": "20:00",
@@ -60,7 +62,8 @@
       0.45,
       0.44,
       0.94
-     ]
+     ],
+     "inscricao": "https://neuron.konami.net/link/47zgwvex91trek88"
     },
     {
      "hora": "20:30",
@@ -76,7 +79,8 @@
       0.46,
       0.96
      ],
-     "modelo": "Pirate Lounge (Standard)"
+     "modelo": "Pirate Lounge (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685123"
     }
    ]
   },
@@ -100,7 +104,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Christmas Pauper Night"
+     "modelo": "Christmas Pauper Night",
+     "companion": "23G2D73"
     },
     {
      "hora": "20:00",
@@ -116,7 +121,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Christmas Nexus Night"
+     "modelo": "Christmas Nexus Night",
+     "inscricao": "https://playriftbound.com/events/117780080460765906"
     },
     {
      "hora": "20:00",
@@ -132,7 +138,8 @@
       0.5,
       1.0
      ],
-     "modelo": "Christmas Evolution Cup"
+     "modelo": "Christmas Evolution Cup",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8814516"
     }
    ]
   },
@@ -156,7 +163,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Christmas ST37 + ST38 Release Deck Battle"
+     "modelo": "Christmas ST37 + ST38 Release Deck Battle",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/7386961"
     },
     {
      "hora": "15:00",
@@ -172,7 +180,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Night City Brawl (Semanal)"
+     "modelo": "Night City Brawl (Semanal)",
+     "inscricao": "https://melee.gg/Tournament/View/528235"
     },
     {
      "hora": "18:00",
@@ -188,7 +197,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pilot Party (Fim de semana)"
+     "modelo": "Pilot Party (Fim de semana)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685443"
     }
    ]
   },
@@ -246,7 +256,8 @@
       0.47,
       0.97
      ],
-     "modelo": "Holiday Charity Event"
+     "modelo": "Holiday Charity Event",
+     "inscricao": "https://neuron.konami.net/link/e7vjj9d4qf4av7jz"
     }
    ]
   }
