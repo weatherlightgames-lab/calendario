@@ -34,7 +34,8 @@
       0.5,
       0.55,
       1.0
-     ]
+     ],
+     "companion": "435VEGE"
     },
     {
      "hora": "20:00",
@@ -49,7 +50,8 @@
       0.6,
       0.44,
       0.94
-     ]
+     ],
+     "inscricao": "https://neuron.konami.net/link/ozj8qftno470df6p"
     },
     {
      "hora": "20:30",
@@ -65,7 +67,8 @@
       0.48,
       0.98
      ],
-     "modelo": "Pirate Lounge (Standard)"
+     "modelo": "Pirate Lounge (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8685124"
     }
    ]
   },
@@ -88,7 +91,8 @@
       0.45,
       0.48,
       0.98
-     ]
+     ],
+     "companion": "GRWY5EZ"
     },
     {
      "hora": "20:00",
@@ -104,7 +108,8 @@
       0.47,
       0.97
      ],
-     "modelo": "Pauper Weekly Night"
+     "modelo": "Pauper Weekly Night",
+     "companion": "ZQ2WMX6"
     },
     {
      "hora": "20:00",
@@ -120,7 +125,8 @@
       0.5,
       1.0
      ],
-     "modelo": "Nexus Night (Semanal)"
+     "modelo": "Nexus Night (Semanal)",
+     "inscricao": "https://playriftbound.com/events/117818645844742568"
     }
    ]
   },
@@ -144,7 +150,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pirate Party (Standard)"
+     "modelo": "Pirate Party (Standard)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8494639"
     },
     {
      "hora": "15:00",
@@ -160,7 +167,8 @@
       0.48,
       0.98
      ],
-     "modelo": "Night City Brawl (Semanal)"
+     "modelo": "Night City Brawl (Semanal)",
+     "inscricao": "https://melee.gg/Tournament/View/532394"
     },
     {
      "hora": "18:00",
@@ -176,7 +184,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Pilot Party (Fim de semana)"
+     "modelo": "Pilot Party (Fim de semana)",
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8961950"
     }
    ]
   },
@@ -200,7 +209,8 @@
       0.45,
       0.95
      ],
-     "modelo": "Nexus Afternoon (Fim de semana)"
+     "modelo": "Nexus Afternoon (Fim de semana)",
+     "inscricao": "https://playriftbound.com/events/117818648989138831"
     },
     {
      "hora": "15:00",
@@ -230,7 +240,8 @@
       0.4,
       0.5,
       1.0
-     ]
+     ],
+     "inscricao": "https://www.bandai-tcg-plus.com/event/8961933"
     }
    ]
   }
