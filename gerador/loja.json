@@ -51,8 +51,57 @@
   },
   {
    "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-17",
+   "validThrough": "2026-12-17",
+   "opens": "15:00",
+   "closes": "20:30"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-18",
+   "validThrough": "2026-12-18",
+   "opens": "15:00",
+   "closes": "23:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-19",
+   "validThrough": "2026-12-20",
+   "opens": "15:00",
+   "closes": "20:30"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-22",
+   "validThrough": "2026-12-23",
+   "opens": "15:00",
+   "closes": "23:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
    "validFrom": "2026-12-24",
-   "validThrough": "2026-12-24",
+   "validThrough": "2026-12-25",
+   "opens": "00:00",
+   "closes": "00:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-26",
+   "validThrough": "2026-12-27",
+   "opens": "15:00",
+   "closes": "20:30"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-29",
+   "validThrough": "2026-12-30",
+   "opens": "15:00",
+   "closes": "23:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "validFrom": "2026-12-31",
+   "validThrough": "2027-01-07",
    "opens": "00:00",
    "closes": "00:00"
   }

@@ -9,13 +9,13 @@ X-WR-CALDESC:Eventos da Weatherlight em Évora
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-18-digi-christmas-evolution-cup@eventos.weatherlightgames.pt
-DTSTAMP:20261213T173222Z
-DTSTART:20261218T200000Z
-DTEND:20261218T230000Z
-SUMMARY:Christmas Evolution Cup · Digimon Card Game (Weatherlight)
-DESCRIPTION:Inscrição: https://www.bandai-tcg-plus.com/event/8814516\nDetalhes: https://eventos.weatherlightgames.pt/digimon/christmas-evolution-cup/
+UID:2026-12-27-digi-tamer-party@eventos.weatherlightgames.pt
+DTSTAMP:20261220T120644Z
+DTSTART:20261227T150000Z
+DTEND:20261227T180000Z
+SUMMARY:Tamer Party · Digimon Card Game (Weatherlight)
+DESCRIPTION:Detalhes: https://eventos.weatherlightgames.pt/digimon/tamer-party/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
-URL:https://eventos.weatherlightgames.pt/digimon/christmas-evolution-cup/
+URL:https://eventos.weatherlightgames.pt/digimon/tamer-party/
 END:VEVENT
 END:VCALENDAR

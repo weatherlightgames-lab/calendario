@@ -13,7 +13,7 @@
 - Discord (comunidade): https://discord.gg/HTCZeJZuVk
 
 ## Calendário
-- [Calendário da semana](https://eventos.weatherlightgames.pt/): Semana de 16 a 20 de dezembro, atualizado todas as semanas.
+- [Calendário da semana](https://eventos.weatherlightgames.pt/): Semana de 22 a 27 de dezembro, atualizado todas as semanas.
 - [Calendário para subscrever (.ics)](https://eventos.weatherlightgames.pt/calendario.ics)
 - [Primeira vez num evento](https://eventos.weatherlightgames.pt/primeira-vez/): check-in, aplicações por jogo, o que levar.
 - [Novo em Évora?](https://eventos.weatherlightgames.pt/novo-em-evora/): para quem chegou há pouco à cidade (estudantes, Erasmus, quem veio trabalhar) e quer conhecer pessoas: eventos regulares de jogos por dia, horários e preços. Em inglês: [New in Évora?](https://eventos.weatherlightgames.pt/en/new-in-evora/).
@@ -21,7 +21,7 @@
 - [Novidades Weatherlight](https://novidades.weatherlightgames.pt/): produtos que acabaram de chegar à loja (TCG, figuras de anime, blind boxes, Gunpla, peluches), atualizado de hora a hora.
 
 ## Eventos regulares (todas as semanas; em feriados e férias confirmar no calendário)
-- [Commander Afternoon — Magic: The Gathering](https://eventos.weatherlightgames.pt/magic/commander-afternoon/): todas as quartas às 16:00, Gratuito
+- [Commander Afternoon — Magic: The Gathering](https://eventos.weatherlightgames.pt/magic/commander-afternoon/): todas as quartas às 17:00, Gratuito
 - [Modern (Store Credit) — Magic: The Gathering](https://eventos.weatherlightgames.pt/magic/modern/): todas as quartas às 20:00, 6,00 €
 - [Duelist Lounge — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/): todas as quartas às 20:00, 5,00 €
 - [Pirate Lounge — One Piece Card Game](https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/): todas as quartas às 20:30, 5,50 €
@@ -36,11 +36,6 @@
 - [Duelist Party — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-party/): todos os domingos às 15:00, 5,00 €
 
 ## Próximos eventos especiais
-- [Daggerheart Learn-to-Play — TTRPG](https://eventos.weatherlightgames.pt/ttrpg/daggerheart-learn-to-play/): domingo, 13 de dezembro às 15:00, Gratuito
-- [Christmas Pauper Night — Magic: The Gathering](https://eventos.weatherlightgames.pt/magic/christmas-pauper-night/): sexta-feira, 18 de dezembro às 20:00, 6,50 €
-- [Christmas Nexus Night — Riftbound: League of Legends TCG](https://eventos.weatherlightgames.pt/riftbound/christmas-nexus-night/): sexta-feira, 18 de dezembro às 20:00, 6,50 €
-- [Christmas Evolution Cup — Digimon Card Game](https://eventos.weatherlightgames.pt/digimon/christmas-evolution-cup/): sexta-feira, 18 de dezembro às 20:00, 5,50 €
-- [Christmas ST37 + ST38 Release Deck Battle — One Piece Card Game](https://eventos.weatherlightgames.pt/one-piece/christmas-st37-st38-release-deck-battle/): sábado, 19 de dezembro às 15:00, 16,00 €
 - [Summoner's Skirmish Dezembro — Riftbound: League of Legends TCG](https://eventos.weatherlightgames.pt/riftbound/summoner-s-skirmish-dezembro/): domingo, 20 de dezembro às 10:30, 13,00 €
 - [Christmas League Challenge — Pokémon TCG](https://eventos.weatherlightgames.pt/pokemon/christmas-league-challenge/): domingo, 20 de dezembro às 15:00, 6,50 €
 - [Holiday Charity Event — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/): domingo, 20 de dezembro às 15:00, 5,00 €

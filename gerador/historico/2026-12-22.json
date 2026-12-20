@@ -1,0 +1,239 @@
+{
+ "semana": "Semana de 22 a 27 de dezembro",
+ "introducao": [
+  "O Natal é uma época de juntar família e amigos - e na Weatherlight não podiam faltar eventos nesta época festiva! 🎄",
+  "De Magic a Digimon, com Riftbound, One Piece, Yu-Gi-Oh, Pokémon, Cyberpunk e Gundam a juntarem-se à festa, há espaço para todos os teus hobbies favoritos! 🙌"
+ ],
+ "destaques": [
+  "Esta semana abrimos na Terça e na Quarta - e fechamos na Quinta e Sexta para o Natal! 🎄",
+  {
+   "texto": "Quarta estreamos a Pauper Weekly Night, com booster de participação para todos! ✨",
+   "eventos": [
+    "Pauper Weekly Night"
+   ]
+  }
+ ],
+ "intro_modo": "curta",
+ "dias": [
+  {
+   "dia": "Terça-feira",
+   "data": "22 de dezembro",
+   "iso": "2026-12-22",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "17:00",
+     "jogo": "magic",
+     "nome_jogo": "Magic: The Gathering",
+     "evento": "Commander Afternoon",
+     "preco": 0,
+     "esgotado": false,
+     "arte": "commander",
+     "story": "s22-01",
+     "recorte": [
+      0.5,
+      0.55,
+      1.0
+     ]
+    },
+    {
+     "hora": "20:00",
+     "jogo": "ygo",
+     "nome_jogo": "Yu-Gi-Oh!",
+     "evento": "Duelist Lounge",
+     "preco": 5,
+     "esgotado": false,
+     "arte": "duelist",
+     "story": "s22-02",
+     "recorte": [
+      0.6,
+      0.44,
+      0.94
+     ]
+    },
+    {
+     "hora": "20:30",
+     "jogo": "op",
+     "nome_jogo": "One Piece Card Game",
+     "evento": "Pirate Lounge",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pirate",
+     "story": "s22-03",
+     "recorte": [
+      0.55,
+      0.48,
+      0.98
+     ],
+     "modelo": "Pirate Lounge (Standard)"
+    }
+   ]
+  },
+  {
+   "dia": "Quarta-feira",
+   "data": "23 de dezembro",
+   "iso": "2026-12-23",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "17:00",
+     "jogo": "magic",
+     "nome_jogo": "Magic: The Gathering",
+     "evento": "Commander Afternoon",
+     "preco": 0,
+     "esgotado": false,
+     "arte": "commander-2",
+     "story": "s22-04",
+     "recorte": [
+      0.45,
+      0.48,
+      0.98
+     ]
+    },
+    {
+     "hora": "20:00",
+     "jogo": "magic",
+     "nome_jogo": "Magic: The Gathering",
+     "evento": "Pauper Weekly Night",
+     "preco": 6,
+     "esgotado": false,
+     "arte": "pauper-weekly",
+     "story": "s22-05",
+     "recorte": [
+      0.5,
+      0.47,
+      0.97
+     ],
+     "modelo": "Pauper Weekly Night",
+     "texto": "Atenção Jogadores de Magic! 📣\n\nO Pauper vai crescer na Weatherlight - agora todas as semanas e pronto para receber todo o tipo de jogadores, iniciantes, recorrentes e retornados! ✨\n\nFormato: Pauper (Suíço)\n\nPreço: 6.00€\n\nPrémios:\n1º 1 Booster + 1 Promo Pack Foil;\n2º 1 Booster + 1 Promo Pack.\n\nE AINDA!\n- 1 Booster de participação para todos os jogadores.\n\nTodos os jogadores estão ainda habilitados ao sorteio de 1 Promo Pack!\n\nJunta-te à nossa comunidade e vem jogar connosco! ⛵️"
+    },
+    {
+     "hora": "20:00",
+     "jogo": "rift",
+     "nome_jogo": "Riftbound: League of Legends TCG",
+     "evento": "Nexus Night",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "nexus-night",
+     "story": "s22-06",
+     "recorte": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "modelo": "Nexus Night (Semanal)"
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "data": "26 de dezembro",
+   "iso": "2026-12-26",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "15:00",
+     "jogo": "op",
+     "nome_jogo": "One Piece Card Game",
+     "evento": "Pirate Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pirate-party",
+     "story": "s22-07",
+     "recorte": [
+      0.62,
+      0.45,
+      0.95
+     ],
+     "modelo": "Pirate Party (Standard)"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "cyber",
+     "nome_jogo": "Cyberpunk TCG",
+     "evento": "Night City Brawl",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "nightcity",
+     "story": "s22-08",
+     "recorte": [
+      0.65,
+      0.48,
+      0.98
+     ],
+     "modelo": "Night City Brawl (Semanal)"
+    },
+    {
+     "hora": "18:00",
+     "jogo": "gundam",
+     "nome_jogo": "Gundam Card Game",
+     "evento": "Pilot Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "pilot-party",
+     "story": "s22-09",
+     "recorte": [
+      0.45,
+      0.45,
+      0.95
+     ],
+     "modelo": "Pilot Party (Fim de semana)"
+    }
+   ]
+  },
+  {
+   "dia": "Domingo",
+   "data": "27 de dezembro",
+   "iso": "2026-12-27",
+   "fuso": "+00:00",
+   "eventos": [
+    {
+     "hora": "15:00",
+     "jogo": "rift",
+     "nome_jogo": "Riftbound: League of Legends TCG",
+     "evento": "Nexus Afternoon",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "nexus-afternoon",
+     "story": "s22-10",
+     "recorte": [
+      0.62,
+      0.45,
+      0.95
+     ],
+     "modelo": "Nexus Afternoon (Fim de semana)"
+    },
+    {
+     "hora": "15:00",
+     "jogo": "poke",
+     "nome_jogo": "Pokémon TCG",
+     "evento": "Weekly League",
+     "preco": 6.5,
+     "esgotado": false,
+     "arte": "weekly-league",
+     "story": "s22-11",
+     "recorte": [
+      0.5,
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "hora": "15:00",
+     "jogo": "digi",
+     "nome_jogo": "Digimon Card Game",
+     "evento": "Tamer Party",
+     "preco": 5.5,
+     "esgotado": false,
+     "arte": "tamer",
+     "story": "s22-12",
+     "recorte": [
+      0.4,
+      0.5,
+      1.0
+     ]
+    }
+   ]
+  }
+ ]
+}
