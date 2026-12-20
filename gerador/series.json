@@ -39,6 +39,25 @@
   ]
  },
  {
+  "slug": "magic/pauper-weekly-night",
+  "titulo": "Pauper Weekly Night",
+  "jogo": "magic",
+  "nome_jogo": "Magic: The Gathering",
+  "dia": "Friday",
+  "hora": "20:00",
+  "preco": 6,
+  "modelo": "Pauper Weekly Night",
+  "eventos": [
+   "Pauper Weekly Night"
+  ],
+  "arte": "pauper-weekly",
+  "faq": [
+   "competitivos",
+   "iniciante"
+  ],
+  "desde": "2027-01-08"
+ },
+ {
   "slug": "yu-gi-oh/duelist-lounge",
   "titulo": "Duelist Lounge",
   "jogo": "ygo",
