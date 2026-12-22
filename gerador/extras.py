@@ -201,17 +201,17 @@ def primeira_vez(SER):
            ".apps li{display:grid;grid-template-columns:minmax(9rem,15rem) 1fr;gap:.2rem 1rem}.apps li span:last-child{color:var(--muted)}"
            "@media (max-width:560px){.apps li{grid-template-columns:1fr}}"
            ".passos li{border:0;padding:.9rem 1.1rem;transition:transform .15s}.passos li:nth-child(1){background:#e6eff1}.passos li:nth-child(2){background:#cddde1}.passos li:nth-child(3){background:#a9c3ca}"
-           ".passos li:nth-child(4){background:#4f7a87}.passos li:nth-child(5){background:#2b4a55}"
+           ".passos li:nth-child(4){background:#446d79}.passos li:nth-child(5){background:#2b4a55}"
            ".passos li:nth-child(n+4)>strong,.passos li:nth-child(n+4) p,.passos li:nth-child(n+4) p strong{color:#fff}.passos li:nth-child(n+4) p{color:#e1ecef}.passos li:nth-child(n+4) a{color:#fff}"
            ".passos li:nth-child(n+4)::before{background:#fff;color:#2b4a55}.passos li:nth-child(-n+3) p{color:#2c4750}.passos li:nth-child(-n+3)>strong{color:#15262c}"
-           ":root[data-theme=dark] .passos li:nth-child(1){background:#1a2f36}:root[data-theme=dark] .passos li:nth-child(2){background:#1f3a43}:root[data-theme=dark] .passos li:nth-child(3){background:#274752}:root[data-theme=dark] .passos li:nth-child(4){background:#30586a}:root[data-theme=dark] .passos li:nth-child(5){background:#3b6b7e}"
+           ":root[data-theme=dark] .passos li:nth-child(1){background:#1a2f36}:root[data-theme=dark] .passos li:nth-child(2){background:#1f3a43}:root[data-theme=dark] .passos li:nth-child(3){background:#274752}:root[data-theme=dark] .passos li:nth-child(4){background:#30586a}:root[data-theme=dark] .passos li:nth-child(5){background:#366477}"
            ":root[data-theme=dark] .passos li>strong{color:#fff}:root[data-theme=dark] .passos li p{color:#d4e4e8}:root[data-theme=dark] .passos li a{color:#fff}:root[data-theme=dark] .passos li::before{background:#8cc4d2;color:#0f1d22}"
-           "@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .passos li:nth-child(1){background:#1a2f36}:root:not([data-theme=light]) .passos li:nth-child(2){background:#1f3a43}:root:not([data-theme=light]) .passos li:nth-child(3){background:#274752}:root:not([data-theme=light]) .passos li:nth-child(4){background:#30586a}:root:not([data-theme=light]) .passos li:nth-child(5){background:#3b6b7e}"
+           "@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .passos li:nth-child(1){background:#1a2f36}:root:not([data-theme=light]) .passos li:nth-child(2){background:#1f3a43}:root:not([data-theme=light]) .passos li:nth-child(3){background:#274752}:root:not([data-theme=light]) .passos li:nth-child(4){background:#30586a}:root:not([data-theme=light]) .passos li:nth-child(5){background:#366477}"
            ":root:not([data-theme=light]) .passos li>strong{color:#fff}:root:not([data-theme=light]) .passos li p{color:#d4e4e8}:root:not([data-theme=light]) .passos li a{color:#fff}:root:not([data-theme=light]) .passos li::before{background:#8cc4d2;color:#0f1d22}}"
            ".lgs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}@media (max-width:760px){.lgs{grid-template-columns:repeat(2,minmax(0,1fr))}}"
            ".lgcard{display:grid;grid-template-rows:4rem auto;gap:.45rem;justify-items:center;align-items:center;text-decoration:none;background:var(--lgbg);border:1.5px solid var(--gc);border-radius:10px;padding:.8rem .7rem .6rem;transition:transform .15s,box-shadow .15s}"
            ".lgcard:hover{transform:translateY(-2px);box-shadow:0 8px 18px -10px var(--gc)}.lgcard span{display:flex;align-items:center;justify-content:center;height:100%;width:100%}.lgcard img{max-height:3.2rem;max-width:100%;width:auto;height:auto;object-fit:contain}"
-           "main .lgcard em{font-style:normal;font-size:.85rem;color:var(--link)}")
+           "main .lgcard em{font-style:normal;font-size:.85rem;color:#375762}")
     page = cabeca("Primeira vez num evento? | Weatherlight, Évora", desc, url, [faq], css) + f"""
 <body>
 <header>
@@ -447,7 +447,7 @@ def arquivo(semanas, ESP, RECAP):
     chips = ''.join(f'<button type="button" class="f" data-g="{g}" aria-pressed="false">{html.escape(next(e["nome_jogo"] for e in passados if e["jogo"]==g))}</button>' for g in jogos)
     url = f"{BASE}/arquivo/"
     desc = "Arquivo dos eventos especiais da Weatherlight em Évora, no Alentejo: Prereleases, Release Events, Store Championships e torneios de Magic, Pokémon, One Piece, Yu-Gi-Oh!, Riftbound, Gundam, Digimon e Cyberpunk."
-    css = (".mes{font:500 1.3rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.05em;margin:1.6rem 0 .2rem;color:var(--brass)}.mes:first-of-type{margin-top:0}"
+    css = (".mes{font:500 1.3rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.05em;margin:1.6rem 0 .2rem;color:var(--ouro)}.mes:first-of-type{margin-top:0}"
            ".sem{margin-top:.9rem}.sem-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem 1rem;margin-bottom:.5rem}"
            ".sem-h h3{font:500 1rem var(--body);margin:0}.sem-h span{font-size:.88rem;color:var(--muted)}.sem-h a{color:var(--link)}"
            ".ec{grid-template-columns:72px minmax(0,1fr);align-items:start;gap:.9rem}.ec img,.ec .ph{width:72px;aspect-ratio:3/4;height:auto;border-radius:5px;object-fit:cover;background:var(--foam);display:block}"

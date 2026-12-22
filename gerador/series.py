@@ -345,7 +345,7 @@ def novidades_html(q, titulo=None, maximo=8, lingua="pt", variado=False):
            ".nvd-c{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem}"
            ".nvd-c:hover{border-color:var(--sea-2)}.nvd-i{display:block;aspect-ratio:1;background:#fff;border-radius:6px;overflow:hidden}"
            ".nvd-i img{width:100%;height:100%;object-fit:contain;transform:scale(1.25)}.nvd-c strong{font-weight:500;font-size:.9rem;line-height:1.3}"
-           ".nvd-c .price{color:var(--brass);margin-top:auto}</style>")
+           ".nvd-c .price{color:var(--ouro);margin-top:auto}</style>")
     return (f'<section class="box nvd" data-q="{html.escape(q)}" hidden><h2>{html.escape(titulo)}</h2>{css}<div class="nvd-g"></div>'
             + (f'<p class="m small">See everything that arrived in <a href="{NOVIDADES}/en/" target="_blank" rel="noopener">Weatherlight New Arrivals</a>, or browse the <a href="https://www.weatherlightgames.pt/" target="_blank" rel="noopener">online store</a> (in Portuguese).</p></section>' if lingua == "en" else
                f'<p class="m small">Vê tudo o que chegou nas <a href="{NOVIDADES}/" target="_blank" rel="noopener">Novidades Weatherlight</a>.</p></section>')
