@@ -6,7 +6,7 @@
 - Morada: Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal
 - Telefone: +351 266 735 119
 - Email: weatherlightgames@gmail.com
-- Horário: Segunda e Terça: Encerrados; Quarta e Sexta: 15:00 – 23:00; Quinta, Sábado e Domingo: 15:00 – 20:30
+- Horário: Segunda e Terça: Encerrados; Quarta e Sexta: 15:00 – 23:00; Quinta, Sábado e Domingo: 15:00 – 20:30; 22/12 e 23/12: 15:00 – 23:00; 24/12 e 25/12: Encerrados; 29/12 e 30/12: 15:00 – 23:00; 31/12 a 7/1: Encerrados
 - Loja online: https://www.weatherlightgames.pt/
 - Mapa: https://maps.app.goo.gl/GnKdFUwrm1J6o46P9
 - Instagram: https://www.instagram.com/weatherlightgames/
@@ -35,11 +35,6 @@
 - [Weekly League — Pokémon TCG](https://eventos.weatherlightgames.pt/pokemon/weekly-league/): todos os domingos às 15:00, 6,50 €
 - [Nexus Afternoon — Riftbound: League of Legends TCG](https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/): todos os domingos às 15:00, 6,50 €
 - [Duelist Party — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-party/): todos os domingos às 15:00, 5,00 €
-
-## Próximos eventos especiais
-- [Summoner's Skirmish Dezembro — Riftbound: League of Legends TCG](https://eventos.weatherlightgames.pt/riftbound/summoner-s-skirmish-dezembro/): domingo, 20 de dezembro às 10:30, 13,00 €
-- [Christmas League Challenge — Pokémon TCG](https://eventos.weatherlightgames.pt/pokemon/christmas-league-challenge/): domingo, 20 de dezembro às 15:00, 6,50 €
-- [Holiday Charity Event — Yu-Gi-Oh!](https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/): domingo, 20 de dezembro às 15:00, 5,00 €
 
 ## Como participar
 - Inscrição na aplicação oficial de cada jogo (conta obrigatória): Bandai TCG+ (One Piece, Digimon, Gundam Card Game), Melee (Cyberpunk TCG), Riftbound Gaming Network (Riftbound), Neuron com KONAMI ID (Yu-Gi-Oh!), Magic: The Gathering Companion com conta Wizards (Magic), Player ID da Pokémon (Pokémon TCG).

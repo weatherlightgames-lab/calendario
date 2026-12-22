@@ -11,6 +11,7 @@ ORDEM = list(DIAS)
 WD = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MESES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 # Igual a HORARIO em extras.py (mudar os dois juntos)
+import horario
 HOURS = [("Monday and Tuesday", "Closed"), ("Wednesday and Friday", "3 pm – 11 pm"), ("Thursday, Saturday and Sunday", "3 pm – 8:30 pm")]
 # Igual a PRECISA em extras.py, em inglês
 NEEDS = {"magic": "Magic: The Gathering Companion app and a Wizards account (you join with the event code)",
@@ -137,7 +138,7 @@ def pagina(SER, FUT):
       <ul class="dates apps" style="margin-top:.9rem">{apps}</ul>
       <p class="m small">For Constructed events, bring your own deck. For Sealed, Draft and Prereleases, you get the cards at the event. Questions? Ask us on <a href="{DISCORD}">Discord</a>.</p></section>
     <section class="box faq"><h2>Frequently asked questions</h2><dl>{''.join(f'<dt>{q}</dt><dd>{a}</dd>' for q, a in faq)}</dl></section>
-    <section class="box"><h2>Visit us</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HOURS)}</ul>
+    <section class="box"><h2>Visit us</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HOURS)}{horario.linhas(True)}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal · <a href="{MAPS}">Open in Maps</a> · +351 266 735 119 · <a href="https://www.weatherlightgames.pt/">Online store</a> (in Portuguese)</p></section>
     <section class="box"><h2>Inside the store</h2>
       <p class="m">More than a dozen card games, anime figures, model kits and accessories, plus tables to play on every week. This is what's waiting for you in Évora.</p>

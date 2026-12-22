@@ -174,13 +174,13 @@ _d0=date.fromisoformat(S['dias'][0]['iso']); SEG=_d0-timedelta(_d0.weekday())
 ISOS_SEM={d['iso'] for d in S['dias']}
 def aviso_reg(s_):
     """Mudança desta semana num evento regular: outro dia/hora, substituído por um especial, ou sem evento."""
-    if s_.get('pausa'): return ''
+    if s_.get('pausa') and not any(serie_de(e) is s_ for d in S['dias'] for e in d['eventos']): return ''
     esp_iso=(SEG+timedelta(DIA_ISO_B[s_['dia']])).isoformat()
     reais=[(d,e) for d in S['dias'] for e in d['eventos'] if serie_de(e) is s_]
-    if any(d['iso']==esp_iso and e['hora']==s_['hora'] for d,e in reais): return ''
+    if any(d['iso']==esp_iso and e['hora']==s_['hora'] for d,e in reais) and not s_.get('pausa'): return ''
     if reais:
         d,e=reais[0]; x=date.fromisoformat(d['iso'])
-        return f'Esta semana: às {e["hora"]}' if d['iso']==esp_iso else f'Esta semana: {DIA_LONGO[x.weekday()]} às {e["hora"]}'
+        return f'Esta semana: às {e["hora"]}' if d['iso']==esp_iso and not s_.get('pausa') else f'Esta semana: {DIA_LONGO[x.weekday()]} às {e["hora"]}'
     for d in S['dias']:
         if d['iso']!=esp_iso: continue
         for e in d['eventos']:
@@ -194,7 +194,7 @@ def reg_li(s_):
     av=aviso_reg(s_)
     dow=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"].index(s_["dia"])
     li=((f'<li data-dow="{dow}" data-h="{s_["hora"]}">' if not s_.get("pausa") and not av else '<li>')+
-        f'<a href="/{s_["slug"]}/">{html.escape(s_["titulo"])}</a><span>{(DIA_PT[s_["dia"]]+" · "+s_["hora"]) if not s_.get("pausa") else "em pausa"}</span></li>')
+        f'<a href="/{s_["slug"]}/">{html.escape(s_["titulo"])}</a><span>{(DIA_PT[s_["dia"]]+" · "+s_["hora"]) if not s_.get("pausa") else "datas a anunciar" if av else "em pausa"}</span></li>')
     return li+(f'<li class="av">↪ {html.escape(av)}</li>' if av else '')
 reg=""
 for k,v in JOGOS.items():

@@ -22,10 +22,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-gundam-pilot-party@eventos.weatherlightgames.pt
-DTSTAMP:20261220T165740Z
+DTSTAMP:20261222T224950Z
 DTSTART;TZID=Europe/Lisbon:20261226T180000
 DTEND;TZID=Europe/Lisbon:20261226T210000
 RRULE:FREQ=WEEKLY;BYDAY=SA
+EXDATE;TZID=Europe/Lisbon:20270102T180000
 SUMMARY:Pilot Party · Gundam Card Game (Weatherlight)
 DESCRIPTION:Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em https://eventos.weatherlightgames.pt/\nDetalhes: https://eventos.weatherlightgames.pt/gundam/pilot-party/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora

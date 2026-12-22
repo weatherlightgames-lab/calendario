@@ -22,10 +22,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-cyberpunk-night-city-brawl@eventos.weatherlightgames.pt
-DTSTAMP:20261220T165740Z
+DTSTAMP:20261222T224950Z
 DTSTART;TZID=Europe/Lisbon:20261226T150000
 DTEND;TZID=Europe/Lisbon:20261226T180000
 RRULE:FREQ=WEEKLY;BYDAY=SA
+EXDATE;TZID=Europe/Lisbon:20270102T150000
 SUMMARY:Night City Brawl · Cyberpunk TCG (Weatherlight)
 DESCRIPTION:Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em https://eventos.weatherlightgames.pt/\nDetalhes: https://eventos.weatherlightgames.pt/cyberpunk/night-city-brawl/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora

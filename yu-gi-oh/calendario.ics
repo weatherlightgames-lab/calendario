@@ -10,22 +10,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-22-ygo-duelist-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261220T202221Z
+DTSTAMP:20261222T224949Z
 DTSTART:20261222T200000Z
 DTEND:20261222T230000Z
 SUMMARY:Duelist Lounge · Yu-Gi-Oh! (Weatherlight)
 DESCRIPTION:Inscrição: https://neuron.konami.net/link/ozj8qftno470df6p\nDetalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
 URL:https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-ygo-holiday-charity-event@eventos.weatherlightgames.pt
-DTSTAMP:20261220T202221Z
-DTSTART:20261220T150000Z
-DTEND:20261220T180000Z
-SUMMARY:Holiday Charity Event · Yu-Gi-Oh! (Weatherlight)
-DESCRIPTION:Inscrição: https://neuron.konami.net/link/e7vjj9d4qf4av7jz\nDetalhes: https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/
-LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
-URL:https://eventos.weatherlightgames.pt/yu-gi-oh/holiday-charity-event/
 END:VEVENT
 END:VCALENDAR

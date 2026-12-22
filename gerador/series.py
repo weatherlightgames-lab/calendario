@@ -1,6 +1,7 @@
 """Gera as páginas fixas dos eventos regulares (../<jogo>/<evento>/index.html), o sitemap.xml e o robots.txt.
 Chamado no fim de build.py. Dados: series.json (eventos regulares), details.json (textos) e semana.json (datas desta semana)."""
 import json, html, re, os
+import horario
 AQUI=os.path.dirname(os.path.abspath(__file__)); RAIZ=os.path.dirname(AQUI)
 BASE='https://eventos.weatherlightgames.pt'
 DISCORD='https://discord.gg/HTCZeJZuVk'; MAPS='https://maps.app.goo.gl/GnKdFUwrm1J6o46P9'
@@ -78,7 +79,7 @@ def proximas(s,S,n=4):
         iso=x.isoformat()
         if iso in reais:
             d,e=reais[iso]; out.append((f"{d['dia']}, {d['data']}",e['hora'],float(e['preco']),e.get('esgotado',False),True))
-        elif not (ini<=x<=fim) and iso not in especiais and not s.get('pausa'):
+        elif not (ini<=x<=fim) and iso not in especiais and not s.get('pausa') and not horario.fechado(x):
             out.append((f"{DIA_NOME[x.weekday()]}, {x.day} de {MESES[x.month-1]}",s['hora'],float(s['preco']),False,False))
         x+=dt.timedelta(7)
     return out
@@ -88,21 +89,35 @@ def proximas(s,S,n=4):
 MORADA_S="Weatherlight Games & Collectibles, Rua Frei José Maria Évora, Nº2, 7005-495 Évora"
 VTZ="\r\n".join(["BEGIN:VTIMEZONE","TZID:Europe/Lisbon","BEGIN:DAYLIGHT","TZOFFSETFROM:+0000","TZOFFSETTO:+0100","TZNAME:WEST","DTSTART:19700329T010000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU","END:DAYLIGHT",
                  "BEGIN:STANDARD","TZOFFSETFROM:+0100","TZOFFSETTO:+0000","TZNAME:WET","DTSTART:19701025T020000","RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU","END:STANDARD","END:VTIMEZONE"])
+def sem_evento(s,x):
+    """Dia habitual em que o regular não acontece: loja fechada, ou semana publicada sem ele nesse dia."""
+    import datetime as dt
+    if horario.fechado(x): return True
+    S=json.load(open(os.path.join(AQUI,'semana.json'))); isos=[dt.date.fromisoformat(d['iso']) for d in S['dias']]
+    seg=min(isos)-dt.timedelta(min(isos).weekday())
+    return seg<=x<=seg+dt.timedelta(6) and not any(d['iso']==x.isoformat() and e['jogo']==s['jogo'] and (e['evento'] in s['eventos'] or e.get('modelo')==s['modelo']) for d in S['dias'] for e in d['eventos'])
 def semanal(s):
     """Escreve /ics/semanal-<slug>.ics e devolve o HTML dos links (vazio se o evento está em pausa)."""
     import datetime as dt, urllib.parse
     if s.get('pausa'): return ''
-    hoje=dt.date.today(); x=hoje+dt.timedelta((DIA_ISO[s['dia']]-hoje.weekday())%7)
+    hoje=dt.date.today()
+    if s.get('desde'): hoje=max(hoje,dt.date.fromisoformat(s['desde']))
+    x=hoje+dt.timedelta((DIA_ISO[s['dia']]-hoje.weekday())%7)
+    while sem_evento(s,x): x+=dt.timedelta(7)
+    fora=[y for y in (x+dt.timedelta(7*i) for i in range(1,53)) if sem_evento(s,y)]   # dias fechados já conhecidos: saem da série
     h,m=map(int,s['hora'].split(':')); ini=dt.datetime(x.year,x.month,x.day,h,m); fim=ini+dt.timedelta(hours=3)
     f=lambda d:d.strftime('%Y%m%dT%H%M%S'); dia=["MO","TU","WE","TH","FR","SA","SU"][DIA_ISO[s['dia']]]
     rr=f"RRULE:FREQ=WEEKLY;BYDAY={dia}"; tit=f"{s['titulo']} · {s['nome_jogo']} (Weatherlight)"; url=f"{BASE}/{s['slug']}/"
     desc=f"Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em {BASE}/\nDetalhes: {url}"
-    g='https://calendar.google.com/calendar/render?action=TEMPLATE&'+urllib.parse.urlencode({'text':tit,'dates':f(ini)+'/'+f(fim),'ctz':'Europe/Lisbon','recur':rr,'details':desc,'location':MORADA_S},quote_via=urllib.parse.quote)
+    # o link do Google não aceita exceções: se houver dias fechados nas próximas 3 semanas, começa depois deles
+    perto=[y for y in fora if y<=x+dt.timedelta(21)]
+    ig=ini+(max(perto)-x+dt.timedelta(7) if perto else dt.timedelta()); fg=ig+dt.timedelta(hours=3)
+    g='https://calendar.google.com/calendar/render?action=TEMPLATE&'+urllib.parse.urlencode({'text':tit,'dates':f(ig)+'/'+f(fg),'ctz':'Europe/Lisbon','recur':rr,'details':desc,'location':MORADA_S},quote_via=urllib.parse.quote)
     esc=lambda t:t.replace('\\','\\\\').replace(';','\\;').replace(',','\\,').replace('\n','\\n')
     nome='semanal-'+s['slug'].replace('/','-')+'.ics'
     ics="\r\n".join(["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Weatherlight//Calendario//PT","CALSCALE:GREGORIAN","METHOD:PUBLISH",VTZ,"BEGIN:VEVENT",
         f"UID:{nome[:-4]}@eventos.weatherlightgames.pt",f"DTSTAMP:{dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')}",
-        f"DTSTART;TZID=Europe/Lisbon:{f(ini)}",f"DTEND;TZID=Europe/Lisbon:{f(fim)}",rr,f"SUMMARY:{esc(tit)}",f"DESCRIPTION:{esc(desc)}",
+        f"DTSTART;TZID=Europe/Lisbon:{f(ini)}",f"DTEND;TZID=Europe/Lisbon:{f(fim)}",rr,*[f"EXDATE;TZID=Europe/Lisbon:{f(dt.datetime(y.year,y.month,y.day,h,m))}" for y in fora],f"SUMMARY:{esc(tit)}",f"DESCRIPTION:{esc(desc)}",
         f"LOCATION:{esc(MORADA_S)}",f"URL:{url}","END:VEVENT","END:VCALENDAR",""])
     d=os.path.join(RAIZ,'ics'); os.makedirs(d,exist_ok=True); open(os.path.join(d,nome),'w',newline='').write(ics)
     return f'<span class="cal sem">🔁 Todas as semanas no teu calendário: <a href="{html.escape(g)}">Google</a> · <a href="/ics/{nome}" download>Apple / Outlook</a></span>'
@@ -166,6 +181,11 @@ def gerar(tpl, SER, DET, S):
         quando=f"{PL[s['dia']]} · {s['hora']}"
         # datas desta semana (do calendário)
         datas=[(d,e) for d in S['dias'] for e in d['eventos'] if e['jogo']==s['jogo'] and (e['evento'] in s['eventos'] or e.get('modelo')==s['modelo'])]
+        # regular em pausa que volta nesta semana: mostra a data concreta em vez de "em pausa"
+        import datetime as _dt
+        volta=next(((d,e) for d,e in datas if d['iso']>=_dt.date.today().isoformat()),None) if s.get('pausa') else None
+        if volta: quando=f"{volta[0]['dia']}, {volta[0]['data']} · {volta[1]['hora']}"
+        nota=(f"Esta semana há {s['titulo']}: {(quando[0].lower()+quando[1:]).replace(' · ',', às ')}. As próximas datas são anunciadas no Calendário Weatherlight." if volta else s.get('nota'))
         sub=[{"@type":"Event","name":f"{s['titulo']} - {s['nome_jogo']}","startDate":f"{d['iso']}T{e['hora']}:00{d['fuso']}",
               "location":ADDR,"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled",
               "offers":{"@type":"Offer","price":f"{float(e['preco']):.2f}","priceCurrency":"EUR",
@@ -174,8 +194,8 @@ def gerar(tpl, SER, DET, S):
         DIAS_CURTO={"Monday":"Segundas","Tuesday":"Terças","Wednesday":"Quartas","Thursday":"Quintas","Friday":"Sextas","Saturday":"Sábados","Sunday":"Domingos"}
         h=s['hora'].replace(':00','h') if s['hora'].endswith(':00') else s['hora'].replace(':','h')
         jg={"Magic: The Gathering":"Magic (MTG)","Riftbound: League of Legends TCG":"Riftbound"}.get(s['nome_jogo'],s['nome_jogo'])
-        titulo_g=(f"{s['titulo']} de {jg} em Évora · "+("Em pausa" if s.get('pausa') else f"{DIAS_CURTO[s['dia']]} às {h} · {pr}"))
-        desc_g=((f"{s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo), está em pausa" if s.get('pausa') else f"Joga {s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo): {PL[s['dia']].lower()} às {s['hora']}, {pr.lower() if pr=='Gratuito' else pr}")
+        titulo_g=(f"{s['titulo']} de {jg} em Évora · "+(quando+f" · {pr}" if volta else "Em pausa" if s.get('pausa') else f"{DIAS_CURTO[s['dia']]} às {h} · {pr}"))
+        desc_g=((f"Joga {s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo): {(quando[0].lower()+quando[1:]).replace(' · ',', às ')}, {pr}" if volta else f"{s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo), está em pausa" if s.get('pausa') else f"Joga {s['titulo']} de {mtg(s['nome_jogo'])} na Weatherlight, em Évora (Alentejo): {PL[s['dia']].lower()} às {s['hora']}, {pr.lower() if pr=='Gratuito' else pr}")
                 +"."+(f" Formato: {fmt}." if fmt else "")+" Vê as próximas datas, os prémios e como te inscreves.")
         ld={"@context":"https://schema.org","@type":"EventSeries","name":f"{s['titulo']} - {mtg(s['nome_jogo'])} em Évora","description":desc,
             "url":f"{BASE}/{s['slug']}/","location":ADDR,"organizer":ORG,
@@ -186,7 +206,7 @@ def gerar(tpl, SER, DET, S):
             custo=f"A {s['titulo']} é gratuita!"+(" "+re.sub(r"\s+"," ",re.search(r"Prémios:\s*\n(.+)",txt).group(1)).strip() if txt and re.search(r"Prémios:\s*\n(.+)",txt) else "")
         else:
             custo=f"A inscrição custa {pr}."+(" Além dos prémios, todos os participantes levam para casa: "+"; ".join(part)+"." if part else "")
-        quando_html=(f"{PL[s['dia']]} às {s['hora']}, aqui na <a href=\"{MAPS}\">Weatherlight</a>, em Évora. "
+        quando_html=(f"{quando.replace(' · ',', às ') if volta else PL[s['dia']]+' às '+s['hora']}, aqui na <a href=\"{MAPS}\">Weatherlight</a>, em Évora. "
                      "Em semanas de feriados ou férias o horário pode mudar: confirma sempre no <a href=\"/\">Calendário Weatherlight</a>.")
         perg=[("Quando e onde é?", re.sub(r"<[^>]+>","",quando_html), quando_html)]
         if fmt:
@@ -269,7 +289,7 @@ main a:not(.card),footer a{{color:var(--link)}}
       <li><small>Onde</small><strong><a href="{MAPS}">Weatherlight, Évora</a></strong></li>
     </ul>
     {f'<p class="semcal">{semanal(s)}</p>' if not s.get('pausa') else ''}
-    {f'<p class="nota">{html.escape(s["nota"])}</p>' if s.get('nota') else ''}
+    {f'<p class="nota">{html.escape(nota)}</p>' if nota else ''}
     <section class="intro"><div class="box"><h2>Como funciona</h2><p class="pre">{html.escape(txt or "Detalhes em breve! Entretanto, acompanha o nosso Discord.")}</p></div>{img}</section>
     <section class="box"><h2>Próximas datas</h2>{prox}</section>
     <section class="box faq"><h2>Perguntas frequentes</h2><dl>{''.join(f'<dt>{html.escape(q)}</dt><dd>{ah}</dd>' for q,a,ah in perg)}</dl>
@@ -356,7 +376,7 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
             corpo=(f'{im}<div><small>{topo}</small><strong>{html.escape(titulo)}</strong><span>{linha}</span>'
                    +(f'<em>{cta}</em>' if cta else '')+'</div>')
             return f'<a class="card ec" href="{href}">{corpo}</a>' if href else f'<div class="card ec">{corpo}</div>'
-        rc=''.join(cartao(s.get('arte'),(PL[s['dia']]+' · '+s['hora']) if not s.get('pausa') else 'Em pausa',s['titulo'],preco_txt(float(s['preco'])),f'/{s["slug"]}/','Ver página →') for s in regs)
+        rc=''.join(cartao(s.get('arte'),(PL[s['dia']]+' · '+s['hora']) if not s.get('pausa') else ('Esta semana' if any(slug_de(e)==s['slug'] and e['jogo']==g for d in S['dias'] for e in d['eventos']) else 'Em pausa'),s['titulo'],preco_txt(float(s['preco'])),f'/{s["slug"]}/','Ver página →') for s in regs)
         sem=''
         for d in S['dias']:
             for e in d['eventos']:

@@ -12,6 +12,7 @@ from extras import cabeca, ALVO, RAIZ, HORARIO
 ORDEM = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 DIA_PT = {"Wednesday": "Quarta", "Thursday": "Quinta", "Friday": "Sexta", "Saturday": "Sábado", "Sunday": "Domingo", "Monday": "Segunda", "Tuesday": "Terça"}
 DIA_EN = {d: d for d in ORDEM}
+import horario
 HORARIO_EN = [("Monday and Tuesday", "Closed"), ("Wednesday and Friday", "3 pm – 11 pm"), ("Thursday, Saturday and Sunday", "3 pm – 8:30 pm")]
 INSTA = "https://www.instagram.com/weatherlightgames/"
 ANIME = "https://anime.weatherlightgames.pt/"
@@ -136,7 +137,7 @@ def pt(SER):
     </div></section>
     <section class="box"><h2>Mais do que cartas</h2>
       <p class="m">Também gostas de anime ou de montar Gunpla? Vê as <a href="{ANIME}">figuras de anime</a> e o <a href="{GUNDAM}">Universo Gundam em Évora</a>, com Model Kits, ferramentas e eventos de Gundam.</p></section>
-    <section class="box"><h2>Horário e morada</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO)}</ul>
+    <section class="box"><h2>Horário e morada</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO)}{horario.linhas()}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, Évora · <a href="{MAPS}">Ver no mapa</a> · 266 735 119</p></section>
     <section class="box faq"><h2>Perguntas frequentes</h2><dl>{''.join(f'<dt>{html.escape(q)}</dt><dd>{html.escape(a)}</dd>' for q, a in perg)}</dl></section>
     <p class="m small">🇬🇧 <a href="/en/new-in-evora/" hreflang="en" lang="en">New in Évora? Read this page in English</a></p>
@@ -197,7 +198,7 @@ def en(SER):
     </div></section>
     <section class="box"><h2>More than cards</h2>
       <p class="m">Into anime or building Gunpla? See our <a href="https://anime.weatherlightgames.pt/en/">anime figures</a> and the <a href="{GUNDAM}">Gundam universe in Évora</a>.</p></section>
-    <section class="box"><h2>Opening hours and address</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO_EN)}</ul>
+    <section class="box"><h2>Opening hours and address</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO_EN)}{horario.linhas(True)}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, 7005-495 Évora · <a href="{MAPS}">Map</a> · +351 266 735 119</p></section>
     <section class="box faq"><h2>FAQ</h2><dl>{''.join(f'<dt>{html.escape(q)}</dt><dd>{html.escape(a)}</dd>' for q, a in perg)}</dl></section>
     <p class="m small">🇵🇹 <a href="/novo-em-evora/" hreflang="pt" lang="pt">Ler esta página em português</a></p>

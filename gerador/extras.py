@@ -8,7 +8,7 @@
 """
 import json, os, re, html, datetime as dt
 from PIL import Image, ImageDraw, ImageFont
-import series
+import series, horario
 from series import (UNIVERSOS, universo_card, novidades_html, BASE, MAPS, CA, GL, DISCORD, PL, DIA_NOME, MESES, PASTA, MARCAS, CENTRAL, APPS, PAGA, GRATIS,
                     preco_txt, formato, fmt_mtg, esp_slug)
 
@@ -226,7 +226,7 @@ def primeira_vez(SER):
     <section class="sec"><h2>Como funciona</h2><ol class="passos">{''.join(f'<li><strong>{t}</strong><p>{p}</p></li>' for t, p in passos)}</ol></section>
     <section class="box"><h2>Que aplicação preciso?</h2><ul class="dates apps">{apps}</ul>
       <p class="m small">Em caso de dúvida, pergunta-nos no balcão ou no <a href="{DISCORD}">Discord</a>.</p></section>
-    <section class="box"><h2>Horário da loja</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO)}</ul>
+    <section class="box"><h2>Horário da loja</h2><ul class="dates horario">{''.join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HORARIO)}{horario.linhas()}</ul>
       <p class="m small">Rua Frei José Maria Évora, Nº2, Évora · <a href="{MAPS}">Ver no mapa</a> · 266 735 119</p></section>
     <section class="box"><h2>O que levar</h2>
       <p class="m">Nos eventos <strong>Constructed</strong> trazes o teu baralho. Nos <strong>Sealed</strong>, <strong>Draft</strong> e <strong>Prereleases</strong> recebes as cartas no próprio evento e constróis o baralho na hora, por isso não precisas de trazer nada.</p>
@@ -273,7 +273,7 @@ def llms(SER, FUT, S):
          "> Weatherlight é uma loja de jogos (Local Game Store) em Évora, no Alentejo (Portugal), com Trading Card Games, TTRPGs, Model Kits e colecionáveis. "
          "Organiza eventos semanais e especiais de Magic: The Gathering (MTG), Pokémon TCG, One Piece Card Game, Yu-Gi-Oh!, Riftbound, Digimon, Gundam Card Game, Gundam Assemble e Cyberpunk TCG.", "",
          "## Loja", "- Morada: Rua Frei José Maria Évora, Nº2, 7005-495 Évora, Portugal", "- Telefone: +351 266 735 119",
-         "- Email: weatherlightgames@gmail.com", "- Horário: " + "; ".join(f"{d}: {h}" for d, h in HORARIO), "- Loja online: https://www.weatherlightgames.pt/", f"- Mapa: {MAPS}",
+         "- Email: weatherlightgames@gmail.com", "- Horário: " + "; ".join(f"{d}: {h}" for d, h in HORARIO) + ("".join(f"; {q}: {t}" for q, t in horario.especial())), "- Loja online: https://www.weatherlightgames.pt/", f"- Mapa: {MAPS}",
          "- Instagram: https://www.instagram.com/weatherlightgames/", f"- Discord (comunidade): {DISCORD}", "",
          "## Calendário", f"- [Calendário da semana]({BASE}/): {S['semana']}, atualizado todas as semanas.",
          f"- [Calendário para subscrever (.ics)]({BASE}/calendario.ics)", f"- [Primeira vez num evento]({BASE}/primeira-vez/): check-in, aplicações por jogo, o que levar.", f"- [Novo em Évora?]({BASE}/novo-em-evora/): para quem chegou há pouco à cidade (estudantes, Erasmus, quem veio trabalhar) e quer conhecer pessoas: eventos regulares de jogos por dia, horários e preços. Em inglês: [New in Évora?]({BASE}/en/new-in-evora/).", f"- [English page for visitors]({BASE}/en/): weekly events, how to join, opening hours.", "- [Novidades Weatherlight](https://novidades.weatherlightgames.pt/): produtos que acabaram de chegar à loja (TCG, figuras de anime, blind boxes, Gunpla, peluches), atualizado de hora a hora.", "",
@@ -549,6 +549,8 @@ def gerar(tpl, SER, DET, S, FUT, FEED, ld, inscricao, serie_de=lambda e: None, m
     # horário da loja no rodapé de todas as páginas (exceto a página em inglês, que tem o seu)
     import glob as _g
     hor = '<p class="close hor">🕒 Horário da loja: ' + ' · '.join(f'{d} {h.replace(" – ", "–") if h[0].isdigit() else h.lower()}' for d, h in [HORARIO[1], HORARIO[2], HORARIO[0]]) + '</p>'
+    esp_h = horario.especial()
+    if esp_h: hor += '<p class="close hor"><strong>Horário especial:</strong> ' + ' · '.join(f'{q} {t.replace(" – ", "–") if t[0].isdigit() else t.lower()}' for q, t in esp_h) + '</p>'
     for fn in _g.glob(os.path.join(RAIZ, '**', 'index.html'), recursive=True):
         if os.sep + 'en' + os.sep in fn or os.sep + 'gerador' + os.sep in fn: continue
         p = open(fn).read()

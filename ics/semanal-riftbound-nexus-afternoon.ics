@@ -22,10 +22,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:semanal-riftbound-nexus-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261220T165740Z
-DTSTART;TZID=Europe/Lisbon:20261220T150000
-DTEND;TZID=Europe/Lisbon:20261220T180000
+DTSTAMP:20261222T224950Z
+DTSTART;TZID=Europe/Lisbon:20261227T150000
+DTEND;TZID=Europe/Lisbon:20261227T180000
 RRULE:FREQ=WEEKLY;BYDAY=SU
+EXDATE;TZID=Europe/Lisbon:20270103T150000
 SUMMARY:Nexus Afternoon · Riftbound: League of Legends TCG (Weatherlight)
 DESCRIPTION:Evento semanal. Em feriados e férias o horário pode mudar: confirma sempre em https://eventos.weatherlightgames.pt/\nDetalhes: https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/
 LOCATION:Weatherlight Games & Collectibles\, Rua Frei José Maria Évora\, Nº2\, 7005-495 Évora
