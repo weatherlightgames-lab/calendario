@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-22-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261222T225737Z
+DTSTAMP:20261222T231126Z
 DTSTART:20261222T170000Z
 DTEND:20261222T200000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
@@ -20,7 +20,7 @@ URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261222T225737Z
+DTSTAMP:20261222T231126Z
 DTSTART:20261223T170000Z
 DTEND:20261223T200000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
@@ -30,7 +30,7 @@ URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-magic-pauper-weekly-night@eventos.weatherlightgames.pt
-DTSTAMP:20261222T225737Z
+DTSTAMP:20261222T231126Z
 DTSTART:20261223T200000Z
 DTEND:20261223T230000Z
 SUMMARY:Pauper Weekly Night · Magic: The Gathering (Weatherlight)
