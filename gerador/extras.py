@@ -452,7 +452,7 @@ def arquivo(semanas, ESP, RECAP):
            ".sem-h h3{font:500 1rem var(--body);margin:0}.sem-h span{font-size:.88rem;color:var(--muted)}.sem-h a{color:var(--link)}"
            ".ec{grid-template-columns:72px minmax(0,1fr);align-items:start;gap:.9rem}.ec img,.ec .ph{width:72px;aspect-ratio:3/4;height:auto;border-radius:5px;object-fit:cover;background:var(--foam);display:block}"
            ".ec div{display:grid;gap:.2rem;min-width:0}.ec small{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.ec .chip{font-size:.66rem}"
-           ".rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ec small{font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.sem .rel{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}.filters{margin:0 0 1rem}[hidden]{display:none!important}")
+           ".rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ec small{line-height:1.35;letter-spacing:.02em}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.sem .rel{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}.filters{margin:0 0 1rem}[hidden]{display:none!important}")
     page = cabeca("Arquivo de eventos | Weatherlight, Évora", desc, url, [], css) + f"""
 <body>
 <header>

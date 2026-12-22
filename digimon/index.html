@@ -237,6 +237,10 @@ header.home .wrap{padding-bottom:1.75rem}.redes{display:flex;flex-wrap:wrap;gap:
 :root[data-theme="dark"] .subs-c{background:linear-gradient(135deg,#132a31,#24414b 60%,#2f5562)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .subs-c{background:linear-gradient(135deg,#132a31,#24414b 60%,#2f5562)}}
 :root[data-theme="dark"] .subs .subs-l a{background:#fff;color:#1f3d47}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .subs .subs-l a{background:#fff;color:#1f3d47}}
 @media (max-width:600px){.subs-c{grid-template-columns:1fr;justify-items:center;text-align:center;padding:1rem 1.1rem 1.3rem;margin-top:2.6rem}.subs-aqua{width:120px;margin:-3.6rem 0 -.2rem}.subs .subs-l{justify-content:center}.subs-g{gap:.35rem}.lgc{width:calc((100% - 1.4rem)/5);height:2.5rem;padding:.25rem .3rem;border-radius:7px}.lgc img{max-height:1.3rem}}
+/* ---- botões e links maiores para o dedo ---- */
+.det summary,.insc{min-height:2.25rem;box-sizing:border-box}
+@media (max-width:600px),(pointer:coarse){.det summary,.insc{min-height:2.75rem;padding:.35rem 1rem}.cp{min-height:2.75rem;padding:.35rem 1rem}.acts{gap:.5rem;margin-top:.3rem}
+.ev .tg .chip{padding:.35rem 0;margin:-.35rem 0 -.1rem}.ev .nm{display:block;padding:.2rem 0}}
 </style>
 <style>:root{--ans:#4a7c88}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ans:#9fc9d3}}:root[data-theme="dark"]{--ans:#9fc9d3}
 *,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}
@@ -261,7 +265,7 @@ main a:not(.card),footer a{color:var(--link)}
 </style>
 <style>
 .ec{grid-template-columns:72px minmax(0,1fr);align-items:start;gap:.9rem}.ec img,.ec .ph{width:72px;aspect-ratio:3/4;height:auto;border-radius:5px;object-fit:cover;background:var(--foam);display:block}
-.ec div{display:grid;gap:.15rem;min-width:0}.rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ec small{font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.ec small{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ec div{display:grid;gap:.15rem;min-width:0}.rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.ec small{font-size:.74rem;line-height:1.35;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
 .hd-cta{display:inline-block;justify-self:start;width:max-content;max-width:100%;margin-top:.9rem;font-size:.95rem;color:var(--hd-ink);border:1px solid currentColor;border-radius:999px;padding:.3rem .9rem;text-decoration:none}.hd-cta:hover{background:rgba(255,255,255,.35)}
 .subcal{margin:.8rem 0 0;font-size:.92rem;color:var(--hd-soft)}.subcal a{color:var(--hd-ink)}
 </style>
@@ -279,7 +283,7 @@ main a:not(.card),footer a{color:var(--link)}
 <main>
   <div class="wrap">
     <section class="sec"><h2>Eventos regulares</h2><div class="rel"><a class="card ec" href="/digimon/tamer-party/"><img src="/img/tamer-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Todas as sextas · 20:00</small><strong>Tamer Party</strong><span>5,50 €</span><em>Ver página →</em></div></a></div></section>
-    <section class="sec"><h2>Esta semana</h2><div class="rel"><a class="card ec" href="/digimon/tamer-party/"><img src="/img/tamer-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Domingo, 27 de dezembro · 15:00</small><strong>Tamer Party</strong><span>5,50 €</span><em>Ver página →</em></div></a></div></section>
+    <section class="sec"><h2>Esta semana</h2><div class="rel"><a class="card ec" href="/digimon/tamer-party/"><img src="/img/tamer-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Domingo, 27 dez · 15:00</small><strong>Tamer Party</strong><span>5,50 €</span><em>Ver página →</em></div></a></div></section>
     
     <section class="sec"><h2>Outros eventos de Digimon Card Game</h2><div class="rel"><details class="card ot"><summary><strong>Evolution Cup</strong><span>EX13 Constructed (Suíço) · 6.00€</span><em>Ver detalhes</em></summary><p class="pre">Tamer! 📣
 
@@ -375,32 +379,7 @@ https://world.digimoncard.com/event/2026/release-event/04/
 
 Vem conhecer outros tamers, trocar cartas e fazer uns jogos casuais na Weatherlight Games!
 
-Queres começar a jogar? Temos decks pré-construídos!</p></details><details class="card ot"><summary><strong>Christmas Evolution Cup</strong><span>BT27 Constructed (Suíço) · 5.50€ + 2 bens alimentares</span><em>Ver detalhes</em></summary><p class="pre">Tamer! 📣
-
-A Evolution Cup está de volta à Weatherlight, desta vez numa edição de Natal! 🎄
-Há promos especiais nestes eventos que não podes faltar! ✨
-
-Este é um dos nossos Eventos Solidários: a inscrição inclui 2 bens alimentares, que vamos entregar à Associação Pão e Paz em Évora. 🤝
-
-Check-in: 19:30h - 20:00h
-
-Formato: BT27 Constructed (Suíço)
-
-Preço: 5.50€ + 2 bens alimentares
-
-Prémios:
-1º 1 BT25 BeelStarmon (Alt-Art) + 2 Boosters AD01 + 1 Winner Pack;
-2º 2 Boosters AD01 + 1 Winner Pack;
-Top 4 - 1 BT24-088 Asuna Shiroki (Alt-Art).
-
-E AINDA!
-- 1 Booster de participação;
-- 1 Hurricane Screw Shot Promo de participação;
-- OTP Packs de participação para todos os participantes.
-
-Todos os jogadores estão ainda habilitados ao sorteio de 2 Boosters AD01!
-
-Junta-te à nossa comunidade e vem descobrir este grande jogo! ⛵️</p></details></div><p class="m small">Datas anunciadas no <a href="/">Calendário Weatherlight</a> e no nosso Instagram.</p></section>
+Queres começar a jogar? Temos decks pré-construídos!</p></details></div><p class="m small">Datas anunciadas no <a href="/">Calendário Weatherlight</a> e no nosso Instagram.</p></section>
     <section class="box nvd" data-q="Digimon" hidden><h2>Produtos de Digimon Card Game que chegaram à loja</h2><style>.nvd{margin-top:1.2rem}.nvd-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem;margin:.6rem 0}.nvd-c{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem}.nvd-c:hover{border-color:var(--sea-2)}.nvd-i{display:block;aspect-ratio:1;background:#fff;border-radius:6px;overflow:hidden}.nvd-i img{width:100%;height:100%;object-fit:contain;transform:scale(1.25)}.nvd-c strong{font-weight:500;font-size:.9rem;line-height:1.3}.nvd-c .price{color:var(--ouro);margin-top:auto}</style><div class="nvd-g"></div><p class="m small">Vê tudo o que chegou nas <a href="https://novidades.weatherlightgames.pt/" target="_blank" rel="noopener">Novidades Weatherlight</a>.</p></section><script>(async()=>{const s=document.currentScript.previousElementSibling,g=s.querySelector('.nvd-g');try{const d=await fetch('https://novidades.weatherlightgames.pt/dados.json').then(r=>r.json());const rx=new RegExp(s.dataset.q,'i');let l=d.filter(p=>rx.test(p.nome)&&p.tipo!=='Bilhetes');l=l.slice(0,5);if(!l.length)return;const e=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const sq=u=>u.replace(/\/media\/images\/(thumb\/|square\/)?/,'/media/images/square/');const pr=v=>v==null?'':Number(v).toFixed(2).replace('.',',')+' €';const ut=u=>u+(u.includes('?')?'&':'?')+'utm_source=eventos&utm_medium=site&utm_campaign=novidades';g.innerHTML=l.map(p=>{const im=(p.imagens&&p.imagens[0])||p.imagem;return '<a class="nvd-c" href="'+e(ut(p.url))+'" target="_blank" rel="noopener">'+(im?'<span class="nvd-i"><img src="'+e(sq(im))+'" alt="" loading="lazy"></span>':'')+'<strong>'+e(p.nome)+'</strong><span class="price">'+pr(p.preco)+'</span></a>'}).join('');s.hidden=false}catch(x){}})();</script>
     <section class="sec"><h2>Já fizemos</h2><div class="rel"><a class="card ec" href="/digimon/christmas-evolution-cup/"><img src="/img/natal-digi-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>18/12/2026</small><strong>Christmas Evolution Cup</strong><em>Ver página →</em></div></a><a class="card ec" href="/digimon/bt27-ignition-of-x-release-event/"><img src="/img/bt27-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>04/12/2026</small><strong>BT27 Ignition of X Release Event</strong><em>Ver página →</em></div></a><a class="card ec" href="/digimon/tamer-lounge/"><img src="/img/tamer-lounge-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>20/11/2026</small><strong>Tamer Lounge</strong><em>Ver página →</em></div></a><a class="card ec" href="/digimon/evolution-cup-2026-10-30/"><img src="/img/evo-cup-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>30/10/2026</small><strong>Evolution Cup</strong><em>Ver página →</em></div></a></div><p class="m small">Vê todos no <a href="/arquivo/">Arquivo de eventos</a>.</p></section>
   </div>

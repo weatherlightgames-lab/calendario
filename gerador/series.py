@@ -121,6 +121,18 @@ def semanal(s):
         f"LOCATION:{esc(MORADA_S)}",f"URL:{url}","END:VEVENT","END:VCALENDAR",""])
     d=os.path.join(RAIZ,'ics'); os.makedirs(d,exist_ok=True); open(os.path.join(d,nome),'w',newline='').write(ics)
     return f'<span class="cal sem">🔁 Todas as semanas no teu calendário: <a href="{html.escape(g)}">Google</a> · <a href="/ics/{nome}" download>Apple / Outlook</a></span>'
+# Eventos sazonais ou únicos: só aparecem em "Outros eventos" enquanto houver uma data futura (depois ficam em "Já fizemos")
+SAZONAL=re.compile(r"Christmas|Holiday|Pokéween|Leylines' Eve",re.I)
+def ja_passou(k):
+    import datetime as dt
+    if not SAZONAL.search(k): return False
+    FP=os.path.join(AQUI,'futuros.json'); hoje=dt.date.today().isoformat()
+    return not any(k in (f.get('modelo'),f['evento']) and f['iso']>=hoje for f in (json.load(open(FP)) if os.path.exists(FP) else []))
+DIA_CURTO=["Segunda","Terça","Quarta","Quinta","Sexta","Sábado","Domingo"]
+def data_cartao(iso,hora):
+    """Data curta para os cartões, para a hora caber sempre: "Terça, 22 dez · 17:00"."""
+    import datetime as dt
+    x=dt.date.fromisoformat(iso); return f"{DIA_CURTO[x.weekday()]}, {x.day} {MESES[x.month-1][:3]} · {hora}"
 BASE_DB=json.load(open(os.path.join(AQUI,'base.json')))
 MARCAS=json.load(open(os.path.join(AQUI,'marcas.json')))
 # Páginas-pilar no site principal por jogo (ex.: O Universo Gundam na Weatherlight), em universos.json
@@ -228,6 +240,7 @@ def gerar(tpl, SER, DET, S):
         rel=''.join(f'<a class="card" href="/{o["slug"]}/"><strong>{html.escape(o["titulo"])}</strong><span>{PL[o["dia"]]} · {o["hora"]} · {preco_txt(float(o["preco"]))}</span><em>Ver página →</em></a>' for o in outros)
         cobertos={re.sub(r"\s*\(.*\)$","",n) for o in SER if o['jogo']==s['jogo'] for n in o['eventos']+[o['modelo']]}
         for k in BASE_DB.get(s['jogo'],[]):
+            if ja_passou(k): continue
             nome=limpar(k)
             if k in [o['modelo'] for o in SER] or re.sub(r"\s*\(.*\)$","",k) in cobertos: continue
             t2=DET.get(k)
@@ -382,16 +395,17 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
             for e in d['eventos']:
                 if e['jogo']!=g or d['iso']<hoje: continue
                 sl=slug_de(e)
-                sem+=cartao(e.get('arte'),f"{d['dia']}, {d['data']} · {e['hora']}",e['evento'],preco_txt(float(e['preco']))+(' · Esgotado' if e.get('esgotado') else ''),
+                sem+=cartao(e.get('arte'),data_cartao(d['iso'],e['hora']),e['evento'],preco_txt(float(e['preco']))+(' · Esgotado' if e.get('esgotado') else ''),
                             f'/{sl}/' if sl else '/', 'Ver página →' if sl else 'Ver no calendário →')
         esp=''
         for f in sorted(FUT,key=lambda x:(x['iso'],x['hora'])):
             if f['jogo']!=g or f['iso']<=ult or f['iso']<hoje: continue
             x=dt.date.fromisoformat(f['iso'])
-            esp+=cartao(f.get('arte'),f"{DIA_NOME[x.weekday()]}, {x.day} de {MESES[x.month-1]} · {f['hora']}",f['evento'],preco_txt(float(f['preco'])),f'/{pasta}/{esp_slug(f)}/','Ver página →')
+            esp+=cartao(f.get('arte'),data_cartao(f['iso'],f['hora']),f['evento'],preco_txt(float(f['preco'])),f'/{pasta}/{esp_slug(f)}/','Ver página →')
         cobertos={re.sub(r"\s*\(.*\)$","",n) for o in regs for n in o['eventos']+[o['modelo']]}
         outros=''
         for k in BASE_DB.get(g,[]):
+            if ja_passou(k): continue
             if k in [o['modelo'] for o in regs] or re.sub(r"\s*\(.*\)$","",k) in cobertos or not DET.get(k): continue
             t2=DET[k]; info=" · ".join(x for x in [formato(t2), preco_db(t2)] if x)
             outros+=(f'<details class="card ot"><summary><strong>{html.escape(limpar(k))}</strong><span>{html.escape(info)}</span><em>Ver detalhes</em></summary>'
@@ -417,7 +431,7 @@ def gerar_jogos(SER,DET,S,style,fonts,css2):
 {css2}
 <style>
 .ec{{grid-template-columns:72px minmax(0,1fr);align-items:start;gap:.9rem}}.ec img,.ec .ph{{width:72px;aspect-ratio:3/4;height:auto;border-radius:5px;object-fit:cover;background:var(--foam);display:block}}
-.ec div{{display:grid;gap:.15rem;min-width:0}}.rel:has(.ec){{align-items:stretch}}.ec{{height:100%;min-height:140px}}.ec strong{{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}.ec small{{font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}.ec .chip,.ec span{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}.ec small{{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}}
+.ec div{{display:grid;gap:.15rem;min-width:0}}.rel:has(.ec){{align-items:stretch}}.ec{{height:100%;min-height:140px}}.ec strong{{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}.ec .chip,.ec span{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}.ec small{{font-size:.74rem;line-height:1.35;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}}
 .hd-cta{{display:inline-block;justify-self:start;width:max-content;max-width:100%;margin-top:.9rem;font-size:.95rem;color:var(--hd-ink);border:1px solid currentColor;border-radius:999px;padding:.3rem .9rem;text-decoration:none}}.hd-cta:hover{{background:rgba(255,255,255,.35)}}
 .subcal{{margin:.8rem 0 0;font-size:.92rem;color:var(--hd-soft)}}.subcal a{{color:var(--hd-ink)}}
 </style>

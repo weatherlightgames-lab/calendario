@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-22-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261222T170000Z
 DTEND:20261222T200000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
@@ -20,7 +20,7 @@ URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-ygo-duelist-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261222T200000Z
 DTEND:20261222T230000Z
 SUMMARY:Duelist Lounge · Yu-Gi-Oh! (Weatherlight)
@@ -30,7 +30,7 @@ URL:https://eventos.weatherlightgames.pt/yu-gi-oh/duelist-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-op-pirate-lounge@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261222T203000Z
 DTEND:20261222T233000Z
 SUMMARY:Pirate Lounge · One Piece Card Game (Weatherlight)
@@ -40,7 +40,7 @@ URL:https://eventos.weatherlightgames.pt/one-piece/pirate-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-magic-commander-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261223T170000Z
 DTEND:20261223T200000Z
 SUMMARY:Commander Afternoon · Magic: The Gathering (Weatherlight)
@@ -50,7 +50,7 @@ URL:https://eventos.weatherlightgames.pt/magic/commander-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-magic-pauper-weekly-night@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261223T200000Z
 DTEND:20261223T230000Z
 SUMMARY:Pauper Weekly Night · Magic: The Gathering (Weatherlight)
@@ -60,7 +60,7 @@ URL:https://eventos.weatherlightgames.pt/magic/pauper-weekly-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-rift-nexus-night@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261223T200000Z
 DTEND:20261223T230000Z
 SUMMARY:Nexus Night · Riftbound: League of Legends TCG (Weatherlight)
@@ -70,7 +70,7 @@ URL:https://eventos.weatherlightgames.pt/riftbound/nexus-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-op-pirate-party@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261226T150000Z
 DTEND:20261226T180000Z
 SUMMARY:Pirate Party · One Piece Card Game (Weatherlight)
@@ -80,7 +80,7 @@ URL:https://eventos.weatherlightgames.pt/one-piece/pirate-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-cyber-night-city-brawl@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261226T150000Z
 DTEND:20261226T180000Z
 SUMMARY:Night City Brawl · Cyberpunk TCG (Weatherlight)
@@ -90,7 +90,7 @@ URL:https://eventos.weatherlightgames.pt/cyberpunk/night-city-brawl/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-gundam-pilot-party@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:Pilot Party · Gundam Card Game (Weatherlight)
@@ -100,7 +100,7 @@ URL:https://eventos.weatherlightgames.pt/gundam/pilot-party/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-rift-nexus-afternoon@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261227T150000Z
 DTEND:20261227T180000Z
 SUMMARY:Nexus Afternoon · Riftbound: League of Legends TCG (Weatherlight)
@@ -110,7 +110,7 @@ URL:https://eventos.weatherlightgames.pt/riftbound/nexus-afternoon/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-poke-weekly-league@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261227T150000Z
 DTEND:20261227T180000Z
 SUMMARY:Weekly League · Pokémon TCG (Weatherlight)
@@ -120,7 +120,7 @@ URL:https://eventos.weatherlightgames.pt/pokemon/weekly-league/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-digi-tamer-party@eventos.weatherlightgames.pt
-DTSTAMP:20261222T231126Z
+DTSTAMP:20261222T231423Z
 DTSTART:20261227T150000Z
 DTEND:20261227T180000Z
 SUMMARY:Tamer Party · Digimon Card Game (Weatherlight)

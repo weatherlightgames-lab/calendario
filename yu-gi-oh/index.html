@@ -237,6 +237,10 @@ header.home .wrap{padding-bottom:1.75rem}.redes{display:flex;flex-wrap:wrap;gap:
 :root[data-theme="dark"] .subs-c{background:linear-gradient(135deg,#132a31,#24414b 60%,#2f5562)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .subs-c{background:linear-gradient(135deg,#132a31,#24414b 60%,#2f5562)}}
 :root[data-theme="dark"] .subs .subs-l a{background:#fff;color:#1f3d47}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .subs .subs-l a{background:#fff;color:#1f3d47}}
 @media (max-width:600px){.subs-c{grid-template-columns:1fr;justify-items:center;text-align:center;padding:1rem 1.1rem 1.3rem;margin-top:2.6rem}.subs-aqua{width:120px;margin:-3.6rem 0 -.2rem}.subs .subs-l{justify-content:center}.subs-g{gap:.35rem}.lgc{width:calc((100% - 1.4rem)/5);height:2.5rem;padding:.25rem .3rem;border-radius:7px}.lgc img{max-height:1.3rem}}
+/* ---- botões e links maiores para o dedo ---- */
+.det summary,.insc{min-height:2.25rem;box-sizing:border-box}
+@media (max-width:600px),(pointer:coarse){.det summary,.insc{min-height:2.75rem;padding:.35rem 1rem}.cp{min-height:2.75rem;padding:.35rem 1rem}.acts{gap:.5rem;margin-top:.3rem}
+.ev .tg .chip{padding:.35rem 0;margin:-.35rem 0 -.1rem}.ev .nm{display:block;padding:.2rem 0}}
 </style>
 <style>:root{--ans:#4a7c88}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ans:#9fc9d3}}:root[data-theme="dark"]{--ans:#9fc9d3}
 *,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}
@@ -261,7 +265,7 @@ main a:not(.card),footer a{color:var(--link)}
 </style>
 <style>
 .ec{grid-template-columns:72px minmax(0,1fr);align-items:start;gap:.9rem}.ec img,.ec .ph{width:72px;aspect-ratio:3/4;height:auto;border-radius:5px;object-fit:cover;background:var(--foam);display:block}
-.ec div{display:grid;gap:.15rem;min-width:0}.rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ec small{font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.ec small{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ec div{display:grid;gap:.15rem;min-width:0}.rel:has(.ec){align-items:stretch}.ec{height:100%;min-height:140px}.ec strong{font-size:.98rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.ec .chip,.ec span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.ec small{font-size:.74rem;line-height:1.35;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
 .hd-cta{display:inline-block;justify-self:start;width:max-content;max-width:100%;margin-top:.9rem;font-size:.95rem;color:var(--hd-ink);border:1px solid currentColor;border-radius:999px;padding:.3rem .9rem;text-decoration:none}.hd-cta:hover{background:rgba(255,255,255,.35)}
 .subcal{margin:.8rem 0 0;font-size:.92rem;color:var(--hd-soft)}.subcal a{color:var(--hd-ink)}
 </style>
@@ -279,7 +283,7 @@ main a:not(.card),footer a{color:var(--link)}
 <main>
   <div class="wrap">
     <section class="sec"><h2>Eventos regulares</h2><div class="rel"><a class="card ec" href="/yu-gi-oh/duelist-lounge/"><img src="/img/duelist-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Todas as quartas · 20:00</small><strong>Duelist Lounge</strong><span>5,00 €</span><em>Ver página →</em></div></a><a class="card ec" href="/yu-gi-oh/duelist-party/"><img src="/img/duelist-party-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Todos os domingos · 15:00</small><strong>Duelist Party</strong><span>5,00 €</span><em>Ver página →</em></div></a></div></section>
-    <section class="sec"><h2>Esta semana</h2><div class="rel"><a class="card ec" href="/yu-gi-oh/duelist-lounge/"><img src="/img/duelist-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Terça-feira, 22 de dezembro · 20:00</small><strong>Duelist Lounge</strong><span>5,00 €</span><em>Ver página →</em></div></a></div></section>
+    <section class="sec"><h2>Esta semana</h2><div class="rel"><a class="card ec" href="/yu-gi-oh/duelist-lounge/"><img src="/img/duelist-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>Terça, 22 dez · 20:00</small><strong>Duelist Lounge</strong><span>5,00 €</span><em>Ver página →</em></div></a></div></section>
     
     <section class="sec"><h2>Outros eventos de Yu-Gi-Oh!</h2><div class="rel"><details class="card ot"><summary><strong>Core Booster Premiere</strong><span>Sealed Deck (Suíço) · 22.00€</span><em>Ver detalhes</em></summary><p class="pre">Duelista! 👁️‍🗨️
 
@@ -345,30 +349,7 @@ Sorteio entre todos os participantes:
 De participação:
 - 1 Ultimate Tournament Pack 01.
 
-Vais ficar de fora? 👀</p></details><details class="card ot"><summary><strong>Holiday Charity Event</strong><span>Advanced Constructed (Suíço) · 5.00€ + 2 bens alimentares</span><em>Ver detalhes</em></summary><p class="pre">Duelista! 🧿
-
-O Natal chega ao Yu-Gi-Oh! com o Holiday Charity Event! 🎄
-
-Este é um dos nossos Eventos Solidários: a inscrição inclui 2 bens alimentares, que vamos entregar à Associação Pão e Paz em Évora. 🤝
-
-Formato: Advanced Constructed (Suíço)
-
-Preço: 5.00€ + 2 bens alimentares
-
-Prémios:
-1º 1 Magnificent Maestros + 1 OTS Winner&#x27;s Pack 2026-2027;
-2º 1 Magnificent Monsters.
-
-E AINDA!
-- 1 OTS Tournament Pack 30 por cada vitória.
-
-DE PARTICIPAÇÃO!
-- 1 Ultimate Tournament Pack 02;
-- 1 Booster de participação.
-
-Todos os jogadores estão ainda habilitados ao sorteio de 1 Magnificent Maestros!
-
-Junta-te à comunidade da Weatherlight de um dos jogos mais famosos de sempre! 🙌</p></details></div><p class="m small">Datas anunciadas no <a href="/">Calendário Weatherlight</a> e no nosso Instagram.</p></section>
+Vais ficar de fora? 👀</p></details></div><p class="m small">Datas anunciadas no <a href="/">Calendário Weatherlight</a> e no nosso Instagram.</p></section>
     <section class="box nvd" data-q="Yu-?Gi-?Oh" hidden><h2>Produtos de Yu-Gi-Oh! que chegaram à loja</h2><style>.nvd{margin-top:1.2rem}.nvd-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem;margin:.6rem 0}.nvd-c{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem}.nvd-c:hover{border-color:var(--sea-2)}.nvd-i{display:block;aspect-ratio:1;background:#fff;border-radius:6px;overflow:hidden}.nvd-i img{width:100%;height:100%;object-fit:contain;transform:scale(1.25)}.nvd-c strong{font-weight:500;font-size:.9rem;line-height:1.3}.nvd-c .price{color:var(--ouro);margin-top:auto}</style><div class="nvd-g"></div><p class="m small">Vê tudo o que chegou nas <a href="https://novidades.weatherlightgames.pt/" target="_blank" rel="noopener">Novidades Weatherlight</a>.</p></section><script>(async()=>{const s=document.currentScript.previousElementSibling,g=s.querySelector('.nvd-g');try{const d=await fetch('https://novidades.weatherlightgames.pt/dados.json').then(r=>r.json());const rx=new RegExp(s.dataset.q,'i');let l=d.filter(p=>rx.test(p.nome)&&p.tipo!=='Bilhetes');l=l.slice(0,5);if(!l.length)return;const e=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const sq=u=>u.replace(/\/media\/images\/(thumb\/|square\/)?/,'/media/images/square/');const pr=v=>v==null?'':Number(v).toFixed(2).replace('.',',')+' €';const ut=u=>u+(u.includes('?')?'&':'?')+'utm_source=eventos&utm_medium=site&utm_campaign=novidades';g.innerHTML=l.map(p=>{const im=(p.imagens&&p.imagens[0])||p.imagem;return '<a class="nvd-c" href="'+e(ut(p.url))+'" target="_blank" rel="noopener">'+(im?'<span class="nvd-i"><img src="'+e(sq(im))+'" alt="" loading="lazy"></span>':'')+'<strong>'+e(p.nome)+'</strong><span class="price">'+pr(p.preco)+'</span></a>'}).join('');s.hidden=false}catch(x){}})();</script>
     <section class="sec"><h2>Já fizemos</h2><div class="rel"><a class="card ec" href="/yu-gi-oh/holiday-charity-event/"><img src="/img/natal-ygo-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>20/12/2026</small><strong>Holiday Charity Event</strong><em>Ver página →</em></div></a><a class="card ec" href="/yu-gi-oh/release-event-magnificent-maestros/"><img src="/img/maestros-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>22/11/2026</small><strong>Release Event Magnificent Maestros</strong><em>Ver página →</em></div></a><a class="card ec" href="/yu-gi-oh/ots-championship-beyond-the-brave-2026-11-01/"><img src="/img/ots-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>01/11/2026</small><strong>OTS Championship Beyond the Brave</strong><em>Ver página →</em></div></a><a class="card ec" href="/yu-gi-oh/core-booster-premiere-beyond-the-brave/"><img src="/img/btb-premiere-v.jpg" alt="" width="90" height="120" loading="lazy"><div><small>04/10/2026</small><strong>Core Booster Premiere Beyond the Brave</strong><em>Ver página →</em></div></a></div><p class="m small">Vê todos no <a href="/arquivo/">Arquivo de eventos</a>.</p></section>
   </div>
